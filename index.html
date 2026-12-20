@@ -127,7 +127,7 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 <button class="install" id="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM5 19h14v2H5z"/></svg>Install app</button>
 </div>
 <div class="ios" id="ios">To install: tap <b>Share</b> then <b>Add to Home Screen</b>.</div>
-<nav class="nav" aria-label="Sections"><a href="./" aria-current="page">Training</a><a href='/meals'>Meals</a></nav>
+<nav class="nav" aria-label="Sections"><a href="./" aria-current="page">Training</a><a href="meals.html">Meals</a></nav>
 <h1>Weekly Training Plan</h1>
 <p class="sub">Fat-loss focus · 4 gym days × 60 min + 2 easy cardio days · tap a day, tick each set</p>
 </header>
@@ -145,8 +145,9 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 <details><summary>Pick the right weight</summary><p>Stop each set with 2–3 reps left in the tank. Clean technique beats heavy weight, every time.</p></details>
 <details><summary>Supersets (A1 + A2)</summary><p>Do A1, then go straight to A2 with no rest. Rest 60 seconds after the pair, then repeat. Your heart rate stays high, so you burn more in the same hour.</p></details>
 <details><summary>Can I burn thigh or belly fat directly?</summary><p>No exercise burns fat from one spot. Fat comes off the whole body when you move more and eat right, and the thighs and lower belly are often the last places to shrink. Keep going: leg training makes your legs tighter, not bigger, while you are losing fat.</p></details>
+<details><summary>No machine free?</summary><p>This plan uses dumbbells, a chair, the treadmill and the bike only. If a station is busy, swap in a similar dumbbell exercise instead of skipping it.</p></details>
 <details><summary>When to add weight</summary><p>When every set hits the top of the rep range with good form, add the smallest weight step next session.</p></details>
-<details><summary>Fat loss first, muscle alongside</summary><p>Every gym session ends with 25–40 minutes of cardio, and Wednesday and Friday are easy cardio days. Weights stay short but are not skipped: they keep your muscle so the weight you lose is fat. Shoulders and arms are trained on Tuesday and Saturday.</p></details>
+<details><summary>Fat loss first, muscle alongside</summary><p>Every gym session ends with 25–40 minutes of cardio, and Wednesday and Friday are easy cardio days. Weights stay short but are not skipped: they keep your muscle so the weight you lose is fat. Shoulders and arms are trained on Tuesday and Sunday.</p></details>
 <details><summary>When to stop</summary><p>Sharp joint pain, dizziness, chest discomfort or unusual shortness of breath: stop the session and tell an adult or a coach.</p></details>
 </div>
 <p class="foot">Tutorial buttons open YouTube videos. Set ticks are saved on this device for today only. Fitness guidance, not medical advice.</p>
@@ -160,39 +161,39 @@ const days=[
 {k:'mon',a:'MON',sh:'Rest',d:'Monday',t:'Rest day',m:'',c:'grey',rest:true},
 {k:'tue',a:'TUE',sh:'Full',d:'Tuesday',t:'Full Body Burn A',m:'60 min',c:'grn',ex:[
 E('Goblet Squat','Dumbbell at chest, heels down, sit between the knees.',3,'12','reps','zsN2WvklwDk','A1'),
-E('Lat Pulldown','Chest up, pull the bar to your upper chest.',3,'12','reps','rpkWBC1gCcE','A2'),
+E('One-Arm Dumbbell Row','One hand and knee on the chair, flat back, pull the dumbbell to your hip. Each arm.',3,'12','reps','q:one arm dumbbell row proper form','A2'),
 E('Dumbbell Romanian Deadlift','Push hips back, flat back, weights close to legs.',3,'12','reps','hQgFixeXdZo','B1'),
-E('Seated Dumbbell Shoulder Press','Back on the pad, press up and slightly back.',3,'10–12','reps','WKEl69bIGus','B2'),
+E('Seated Dumbbell Shoulder Press','Sit on the chair with your back supported, press up and slightly back.',3,'10–12','reps','WKEl69bIGus','B2'),
 E('Dumbbell Lateral Raise','Lead with the elbows, stop at shoulder height.',2,'15','reps','Y29xKcze8Ik'),
 E('Incline Treadmill Walk','Brisk pace, slightly out of breath, hands off the rails.',1,'30','min','')]},
 {k:'wed',a:'WED',sh:'Easy',d:'Wednesday',t:'Easy Cardio',m:'30–45 min',c:'yel',ex:[
 E('Easy Incline Walk or Bike','Easy pace: you can talk in full sentences. No sprints.',1,'30–45','min','')],
 note:['Why easy?','This burns extra fat without tiring your legs for tomorrow. If you feel very tired or sore, rest instead.']},
 {k:'thu',a:'THU',sh:'Legs',d:'Thursday',t:'Lower Body + Core Burn',m:'60 min',c:'blue',ex:[
-E('Leg Press','Feet shoulder-width, never lock the knees.',3,'15','reps','ETOAyWM6i6A','A1'),
+E('Dumbbell Sumo Squat','Feet wider than shoulders, toes out, hold one dumbbell between your hands, sit straight down.',3,'15','reps','q:dumbbell sumo squat form','A1'),
 E('Plank','Straight line from head to heels, squeeze glutes.',3,'30','sec','BQu26ABuVS0','A2'),
-E('Goblet Squat','Chest up, knees follow the toes.',3,'12','reps','zsN2WvklwDk','B1'),
+E('Dumbbell Step-Up','Whole foot on the chair, push through the heel, no jumping. Each leg.',3,'10','reps','q:dumbbell step up exercise form','B1'),
 E('Side Plank','Elbow under shoulder, hips high. Each side.',2,'30','sec','0M-erHBl48U','B2'),
 E('Dumbbell Romanian Deadlift','Feel the stretch in the hamstrings.',3,'12','reps','hQgFixeXdZo'),
-E('Bike Intervals','30 s fast, then 90 s easy = 1 round.',8,'1','round',''),
-E('Incline Treadmill Walk','Easy to brisk pace to finish.',1,'10','min','')],
+E('Bike Intervals','30 s fast, then 90 s easy = 1 round.',8,'1','round','')],
 note:['Too hard at first?','Start with 5 bike rounds, then walk on the incline for the rest of the time.']},
 {k:'fri',a:'FRI',sh:'Easy',d:'Friday',t:'Easy Cardio',m:'30–45 min',c:'yel',ex:[
 E('Easy Incline Walk or Bike','Easy pace: you can talk in full sentences. No sprints.',1,'30–45','min','')],
 note:['Why easy?','Tomorrow is a gym day. Keep today light so you train well. If you feel very tired or sore, rest instead.']},
-{k:'sat',a:'SAT',sh:'Full',d:'Saturday',t:'Full Body Burn B',m:'60 min',c:'grn',ex:[
-E('Leg Press','Feet shoulder-width, full controlled range.',3,'12','reps','ETOAyWM6i6A','A1'),
-E('Machine Chest Press','Handles at mid-chest, slow on the way back.',3,'12','reps','4YpxZXFADmc','A2'),
-E('Seated Cable Row','Tall chest, pull elbows back, squeeze shoulder blades.',3,'12','reps','f_r95UajQcg','B1'),
-E('Dumbbell Lateral Raise','Slight bend in the elbows, no shrugging.',3,'15','reps','Y29xKcze8Ik','B2'),
-E('Dumbbell Biceps Curl','Elbows pinned to your sides, no swinging.',2,'12','reps','d_TfENBv38s','C1'),
-E('Triceps Cable Pushdown','Elbows stay still, only forearms move.',2,'12','reps','IBGvZUzoQiQ','C2'),
-E('Incline Treadmill Walk','Brisk pace, slightly out of breath.',1,'30','min','')]},
-{k:'sun',a:'SUN',sh:'Cardio',d:'Sunday',t:'Fat Burn Cardio + Core',m:'60 min',c:'yel',ex:[
+{k:'sat',a:'SAT',sh:'Cardio',d:'Saturday',t:'Fat Burn Cardio + Core',m:'60 min',c:'yel',ex:[
 E('Goblet Squat','Light weight, steady pace.',2,'15','reps','zsN2WvklwDk','A1'),
 E('Plank','Straight line, breathe slowly.',2,'30','sec','BQu26ABuVS0','A2'),
 E('Side Plank','Elbow under shoulder, hips high. Each side.',2,'30','sec','0M-erHBl48U'),
 E('Steady Cardio','Bike or incline walk at a pace where you can talk but not sing.',1,'40','min','')],
+note:['Treadmill safety','Clip the safety cord to your clothes. For a harder workout raise the incline, not the speed.']},
+{k:'sun',a:'SUN',sh:'Full',d:'Sunday',t:'Full Body Burn B',m:'60 min',c:'grn',ex:[
+E('Dumbbell Step-Up','Whole foot on the chair, push through the heel, no jumping. Each leg.',3,'10','reps','q:dumbbell step up exercise form','A1'),
+E('Push-Up','Body in a straight line. Too hard? Hands on the chair. Too easy? Lower for 3 seconds.',3,'8–12','reps','q:push up proper form beginner','A2'),
+E('One-Arm Dumbbell Row','One hand and knee on the chair, flat back, pull the dumbbell to your hip. Each arm.',3,'12','reps','q:one arm dumbbell row proper form','B1'),
+E('Dumbbell Lateral Raise','Slight bend in the elbows, no shrugging.',3,'15','reps','Y29xKcze8Ik','B2'),
+E('Dumbbell Biceps Curl','Elbows pinned to your sides, no swinging.',2,'12','reps','d_TfENBv38s','C1'),
+E('Overhead Dumbbell Triceps Extension','Elbows close to your head, lower behind it slowly.',2,'12','reps','IJ6J7EKprsc','C2'),
+E('Incline Treadmill Walk','Brisk pace, slightly out of breath.',1,'30','min','')],
 note:['Treadmill safety','Clip the safety cord to your clothes. For a harder workout raise the incline, not the speed.']}];
 const col=c=>`var(--${c})`;
 const now=new Date();
@@ -227,7 +228,7 @@ dayEl.innerHTML=`<section class="hero"><div class="top"><div><p class="day">${x.
 <div class="ring" role="img" aria-label="${D} of ${T} sets done"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" stroke-dasharray="${C}" stroke-dashoffset="${off}"/></svg><span><b>${D}/${T}<small>sets</small></b></span></div></div>
 <div class="warm">${x.ex.some(e=>e.g)?'<b>Start:</b> 5 min warm-up · Pairs (A1+A2) back to back · Rest 60 s after each pair':'<b>Pace:</b> easy and steady · you should be able to talk'}</div></section>
 <ol class="ex">${x.ex.map((e,j)=>{const full=exDone(x,j)===e.s;return`<li class="${full?'done':''}"><div class="r1"><span class="num">${full?'✓':j+1}</span><div><div class="nm">${e.g?`<span class="tag">${e.g}</span>`:''}${e.n}</div><p class="tip">${e.tip}</p></div><div class="dose">${e.s>1?e.s+' × ':''}${e.r}<small>${e.s>1?'sets × ':''}${e.u}</small></div></div>
-<div class="r2">${e.v?`<a class="vid" href="${Y+e.v}" target="_blank" rel="noopener">${play}Watch tutorial</a>`:'<span></span>'}<div class="sets" aria-label="Sets">${Array.from({length:e.s},(_,s)=>{const id=`${x.k}-${j}-${s}`;return`<button class="set" data-id="${id}" aria-pressed="${!!st.s[id]}" aria-label="${e.n} set ${s+1}">${s+1}</button>`}).join('')}</div></div></li>`}).join('')}</ol>
+<div class="r2">${e.v?`<a class="vid" href="${e.v.startsWith('q:')?'https://www.youtube.com/results?search_query='+encodeURIComponent(e.v.slice(2)):Y+e.v}" target="_blank" rel="noopener">${play}Watch tutorial</a>`:'<span></span>'}<div class="sets" aria-label="Sets">${Array.from({length:e.s},(_,s)=>{const id=`${x.k}-${j}-${s}`;return`<button class="set" data-id="${id}" aria-pressed="${!!st.s[id]}" aria-label="${e.n} set ${s+1}">${s+1}</button>`}).join('')}</div></div></li>`}).join('')}</ol>
 ${x.note?`<div class="note"><b>${x.note[0]}</b>${x.note[1]}</div>`:''}
 <button class="btn" id="reset">Clear today's ticks</button>`;
 }

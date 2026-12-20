@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1012">
+<title>Meal Ideas · Gym Plan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gym Plan">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1012;--panel:#18191c;--card:#1e2023;--line:#2c2f34;--ink:#f3f1ec;--mute:#9d9c96;--yel:#f2c230;--org:#e8743b;--blue:#2f6fe0;--grn:#2aa565;--c:var(--yel)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.app{max-width:520px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+header{padding-top:calc(24px + env(safe-area-inset-top))}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.logo{flex:none;width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px #0006}
+.logo svg{width:40px;height:40px}
+.brand .nm2{font:800 15px Archivo,sans-serif;letter-spacing:.01em}
+.brand .nm2 small{display:block;font:500 13px Inter,sans-serif;color:var(--mute)}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px;margin:0 0 18px}
+.nav a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;color:var(--mute);text-decoration:none;font:600 14px Inter,sans-serif}
+.nav a[aria-current=page]{background:var(--ink);color:#111}
+.nav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1{font:800 34px/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.day{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:18px}
+.day div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center}
+.day b{display:block;font:800 17px/1.1 Archivo,sans-serif}
+.day small{color:var(--mute);font-size:12px}
+.strip{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 85%,transparent);margin:0 -16px;padding:14px 16px 16px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:4px}
+.tab{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:60px;border-radius:14px;transition:background .18s}
+.tab b{font:800 14px/1 Archivo,sans-serif}
+.tab small{font:500 12px/1 Inter,sans-serif;color:var(--mute)}
+.tab i{width:18px;height:4px;border-radius:2px;background:var(--pc)}
+.tab[aria-selected=true]{background:var(--pc)}
+.tab[aria-selected=true] b,.tab[aria-selected=true] small{color:#111}
+.tab[aria-selected=true] i{background:#111}
+.tab:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.hero{border-radius:22px;padding:20px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 50%,#000));color:#111}
+.hero p{margin:0;font:600 14px Archivo,sans-serif;opacity:.8}
+.hero h2{font:800 28px/1.05 Archivo,sans-serif;margin:4px 0 8px;letter-spacing:-.01em}
+.hero span{font-size:14px;font-weight:500}
+.list{display:grid;gap:10px;margin-top:12px}
+.meal{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.meal summary{list-style:none;cursor:pointer;padding:16px;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:start}
+.meal summary::-webkit-details-marker{display:none}
+.meal summary:focus-visible{outline:3px solid var(--c);outline-offset:-3px;border-radius:18px}
+.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px Archivo,sans-serif;background:color-mix(in srgb,var(--c) 25%,transparent)}
+.meal[open] .num{background:var(--c);color:#111}
+.nm{font:600 18px/1.25 Archivo,sans-serif;margin:5px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
+.chip.p{color:var(--ink)}
+.pm{font:800 22px/1 Archivo,sans-serif;color:var(--mute);padding-top:6px;transition:transform .2s}
+.meal[open] .pm{transform:rotate(45deg);color:var(--ink)}
+.body{padding:0 16px 18px 62px}
+.body h4{font:800 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:4px 0 6px}
+.body ul,.body ol{margin:0 0 14px;padding-left:20px}
+.body li{margin-bottom:4px}
+.body ol li::marker{font-weight:800;color:var(--c)}
+.tipx{background:color-mix(in srgb,var(--c) 12%,var(--panel));border:1px solid color-mix(in srgb,var(--c) 35%,var(--line));border-radius:12px;padding:10px 12px;font-size:14px}
+h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
+.rules{display:grid;gap:8px}
+.rules div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;color:var(--mute)}
+.rules b{color:var(--ink)}
+.foot{color:var(--mute);font-size:13px;margin-top:24px}
+@media(max-width:380px){.body{padding-left:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+<div class="brand">
+<div class="logo" aria-hidden="true"><svg viewBox="0 0 512 512"><rect x="100" y="246" width="312" height="20" rx="10" fill="#111214"/><rect x="156" y="150" width="40" height="212" rx="14" fill="#e5402f"/><rect x="316" y="150" width="40" height="212" rx="14" fill="#e5402f"/><rect x="118" y="186" width="32" height="140" rx="12" fill="#111214"/><rect x="362" y="186" width="32" height="140" rx="12" fill="#111214"/></svg></div>
+<div class="nm2">GYM PLAN<small>Train · Track · Repeat</small></div>
+</div>
+<nav class="nav" aria-label="Sections"><a href="./">Training</a><a aria-current='page' href='/meals'>Meals</a></nav>
+<h1>Meal Ideas</h1>
+<p class="sub">Measured portions for your school day · option 1 of each meal is the main plan</p>
+<div class="day" aria-label="Daily habits">
+<div><b>~3 L</b><small>water</small></div>
+<div><b>3</b><small>meals</small></div>
+<div><b>1–2</b><small>snacks</small></div>
+<div><b>Weigh</b><small>raw food</small></div>
+</div>
+</header>
+
+<div class="strip"><div class="tabs" id="tabs" role="tablist" aria-label="Meals"></div></div>
+<main id="panel" role="tabpanel"></main>
+
+<h3 class="sec">Your day of eating</h3>
+<div class="rules">
+<div><b>07:00 at home:</b> Nescafé made with milk instead of water.</div>
+<div><b>11:20 at school:</b> breakfast sandwich from the list.</div>
+<div><b>During school:</b> 1 apple + 1 banana.</div>
+<div><b>17:30 at home:</b> lunch.</div>
+<div><b>Right after the gym:</b> dinner. On rest days eat it at the same time.</div>
+<div><b>Oil:</b> measure it with a spoon, about 1 teaspoon per meal. Most extra calories hide in oil.</div>
+<div><b>Protein in every meal:</b> eggs, chicken, tuna, meat, cheese or yoghurt.</div>
+</div>
+<p class="foot">Calories and protein are rough estimates. Swap any ingredient for a similar one you have at home. Nutrition guidance, not medical advice.</p>
+</div>
+
+<script>
+{
+const M=(n,kcal,p,time,ing,steps,tip)=>({n,kcal,p,time,ing,steps,tip});
+const meals=[
+{k:'breakfast',t:'Breakfast',w:'11:20 · at school',c:'yel',note:'Make it at home in the morning or the night before, wrap it and take it to school.',list:[
+M('Scrambled Eggs, Pepper & Whole-Grain Bread (main plan)',445,26,'10 min',
+['3 whole eggs','100 g tomato and pepper, chopped','1 teaspoon oil (5 g), measured','2 slices whole-grain toast (or about half a large whole-grain pita)','Cucumber on the side, as much as you like','Salt and black pepper'],
+['Heat the teaspoon of oil in a non-stick pan on medium heat.','Cook the pepper and tomato for 2 minutes.','Beat the eggs with salt and pepper, pour them in and stir until set.','Put it in the bread, let it cool, wrap it and pack it. No cheese in this one.'],
+'A whole round pita is usually more bread than 2 slices of toast: eat half to three quarters of it.'),
+
+M('Egg, Tomato & Pepper Omelette Sandwich',520,30,'10 min',
+['3 eggs','½ tomato, chopped','¼ green or red pepper, chopped','1 tsp oil','2 slices whole-grain toast (or 1 small Syrian bread)','Pinch of salt and black pepper'],
+['Heat the oil in a small pan on medium heat.','Cook the tomato and pepper for 2 minutes until soft.','Beat the eggs with salt and pepper, pour them in and cook until set (about 2 minutes), then fold.','Put the omelette in the bread, let it cool a little, then wrap it in foil.'],
+'Same taste as shakshuka, but it does not leak in your bag.'),
+M('Boiled Egg & White Cheese Sandwich',480,28,'12 min',
+['2 eggs','30 g white cheese (one matchbox-size piece)','Tomato and cucumber slices','2 slices whole-grain toast'],
+['Boil the eggs for 9–10 minutes, then cool them in cold water.','Peel and slice the eggs.','Fill the bread with egg, cheese, tomato and cucumber.','Wrap tightly. Boil a few eggs at once to save time on other days.'],
+'Boiled eggs keep well for 3 days in the fridge.'),
+M('Tuna & Yoghurt Sandwich',450,35,'5 min',
+['1 can tuna in water, drained','1 tbsp plain yoghurt (or 1 tsp mayonnaise)','Tomato, cucumber, a little onion if you like','2 slices whole-grain toast'],
+['Drain the tuna well.','Mix it with the yoghurt, salt and black pepper.','Spread on the bread and add tomato and cucumber.','Wrap it. No cooking needed.'],
+'Pick tuna in water, not oil: same protein, fewer calories.'),
+M('Chicken & Labneh Wrap',500,35,'5 min',
+['100 g leftover cooked chicken from lunch, sliced','1 tbsp labneh or cream cheese','Tomato and pepper slices','1 Syrian bread or tortilla'],
+['Spread the labneh on the bread.','Add the chicken, tomato and pepper.','Roll it tightly and wrap it in foil.'],
+'Cook a little extra chicken at lunch to use the next morning.')]},
+{k:'lunch',t:'Lunch',w:'17:30 · at home',c:'org',note:'Your biggest meal. Half the plate vegetables or salad, a palm-to-hand of protein, a fist of rice, bulgur or pasta.',list:[
+M('Chicken, Rice & Big Salad (main plan)',705,62,'30 min',
+['250 g raw chicken breast (weigh it raw)','250 g cooked rice, about 1½ cups','Salad: 300 g cucumber, tomato and lettuce','1 teaspoon olive oil on the salad, lemon','1 teaspoon oil for cooking the chicken','Salt, pepper, paprika, garlic'],
+['Season the chicken with salt, pepper, paprika and garlic.','Cook it in a pan with the teaspoon of oil, 5–6 minutes per side, until no pink is left.','Weigh the cooked rice onto the plate.','Fill the rest of the plate with the salad, olive oil and lemon.'],
+'Still hungry? Add more cucumber and tomato, not more rice.'),
+
+M('Chicken, Rice & Salad Plate',650,45,'30 min',
+['150 g chicken breast','1 cup cooked rice (one fist)','1 tsp oil','Salt, pepper, paprika, a little garlic','Salad: tomato, cucumber, lettuce, lemon'],
+['Season the chicken with salt, pepper, paprika and garlic.','Cook it in a pan with the oil, 5–6 minutes per side, until no pink is left inside.','Serve it with one fist of rice.','Fill the rest of the plate with salad and a squeeze of lemon.'],
+'This is your usual lunch, just with the portions measured.'),
+M('Oven Kofta with Potatoes & Tomato',700,38,'45 min',
+['150 g lean minced beef','½ onion, grated, and a little parsley','1 medium potato, sliced','1 tomato and ½ pepper, sliced','Salt, pepper, cumin','½ cup tomato sauce or water'],
+['Mix the mince with onion, parsley, salt, pepper and cumin. Shape small fingers or patties.','Put the potato slices in a tray, then the kofta, tomato and pepper on top.','Pour the tomato sauce over it.','Bake at 200 °C for about 35 minutes until the potatoes are soft.'],
+'No frying needed, the oven does the work.'),
+M('Chicken & Vegetable Tomato Pasta',680,45,'25 min',
+['80 g dry pasta','150 g chicken breast, cut in cubes','½ pepper and ½ onion, chopped','1 tomato, chopped, or 3 tbsp tomato paste with water','1 tsp oil, salt, pepper'],
+['Boil the pasta in salted water as written on the pack.','Cook the chicken in the oil until golden, about 6 minutes.','Add onion, pepper and tomato and cook 5 more minutes into a sauce.','Mix in the drained pasta.'],
+'Weigh the dry pasta once so you learn what 80 g looks like.'),
+M('Bulgur with Chicken & Yoghurt',650,48,'25 min',
+['¾ cup cooked bulgur','150 g chicken breast','1 tomato and ½ pepper, chopped','150 g plain yoghurt','1 tsp oil, salt, pepper'],
+['Cook the bulgur with a little tomato paste for colour.','Cook the chicken in the oil, then slice it.','Serve the bulgur with the chicken, fresh tomato and pepper.','Eat it with the yoghurt on the side.'],
+'Bulgur keeps you full longer than white rice.')]},
+{k:'dinner',t:'Dinner',w:'After gym · right after training',c:'blue',note:'Eat within an hour after training: protein first, plus a few carbs to refill your muscles.',list:[
+M('Eggs, Tuna & Potato Plate (main plan)',555,45,'25 min',
+['2 boiled eggs','1 can tuna in water, about 120 g drained','250 g potato, boiled','Small salad','1 teaspoon olive oil and lemon'],
+['Boil the potato for 15–20 minutes and the eggs for 9–10 minutes.','Drain the tuna well.','Plate everything with the salad, the olive oil and lemon.'],
+'Eat it right after the gym. Boil the potato and eggs before you leave if you can.'),
+
+M('Shakshuka with Bread',430,22,'15 min',
+['2 eggs','1 tomato and ½ pepper, chopped','¼ onion (optional)','1 tsp oil','1 slice whole-grain bread','Cucumber on the side'],
+['Cook the onion and pepper in the oil for 3 minutes.','Add the tomato and cook until it turns into a sauce (about 5 minutes).','Make two holes and crack the eggs in. Cover and cook 3–4 minutes.','Eat with one slice of bread and cucumber.'],
+'Your favourite: just keep it to 2 eggs and 1 slice of bread.'),
+M('Yoghurt or Süzme Bowl with Fruit & Oats',400,25,'3 min',
+['250 g plain yoghurt or süzme yoghurt','3 tbsp oats','1 fruit (apple, orange or a few strawberries)','1 tsp honey'],
+['Put the yoghurt in a bowl.','Add the oats and the chopped fruit.','Drizzle the honey on top and eat.'],
+'Fastest option for when you come home tired.'),
+M('Chicken Wrap with Garlic Yoghurt',480,38,'10 min',
+['120 g cooked chicken (from lunch)','1 Syrian bread or tortilla','Tomato, pepper and lettuce','2 tbsp yoghurt with a little garlic and salt'],
+['Warm the chicken in a pan for 2 minutes.','Mix the yoghurt with garlic and salt.','Spread the sauce on the bread, add chicken and vegetables, roll it up.'],
+'A healthier home version of a shawarma wrap.'),
+M('Tuna & Potato Salad',450,35,'20 min',
+['1 can tuna in water, drained','1 medium boiled potato, cubed','Tomato, cucumber, a little onion and parsley','1 tsp olive oil and lemon juice'],
+['Boil the potato for 15 minutes, cool and cube it.','Chop the vegetables.','Mix everything with the tuna, olive oil, lemon and salt.'],
+'Good cold, so you can make it before the gym.')]},
+{k:'snack',t:'Snacks',w:'Drinks · fruit · evening',c:'grn',note:'Small, measured and planned: they stop you eating the big meals "until completely full".',list:[
+M('Evening Yoghurt & Oats Bowl',310,17,'3 min',
+['250 g low-fat plain yoghurt','40 g oats (about 4 tablespoons)','1 teaspoon honey'],
+['Put the yoghurt in a bowl.','Stir in the oats and the honey.','Eat it about an hour before sleep.'],
+'Protein before sleep helps your muscles recover.'),
+M('School Fruit: Apple & Banana',200,1,'0 min',
+['1 apple, about 180 g','1 banana, about 120 g'],
+['Pack both in your bag.','Eat the apple mid-morning and the banana in the afternoon, or when you are hungry.'],
+'Fruit is better than sweets or sweet drinks. Flavoured milk shakes are not a replacement.'),
+M('Morning Nescafé with Milk',150,8,'2 min',
+['1 cup Nescafé','250 ml milk','No sugar'],
+['Make the Nescafé with the milk instead of water.','Drink it at breakfast time at home.'],
+'Keep to one cup a day and none after the afternoon.')]}];
+const $=id=>document.getElementById(id);
+const tabs=$('tabs'),panel=$('panel');
+const h=new Date().getHours();
+let cur=h<14?0:h<19?1:2;
+{const i=meals.findIndex(x=>x.k===location.hash.slice(1));if(i>=0)cur=i}
+function draw(){
+const m=meals[cur];
+document.documentElement.style.setProperty('--c',`var(--${m.c})`);
+tabs.innerHTML=meals.map((x,i)=>`<button class="tab" role="tab" id="t-${x.k}" aria-selected="${i===cur}" aria-controls="panel" style="--pc:var(--${x.c})" data-i="${i}"><b>${x.t}</b><small>${x.w.split(' · ')[0]}</small><i></i></button>`).join('');
+panel.setAttribute('aria-labelledby','t-'+m.k);
+panel.innerHTML=`<section class="hero"><p>${m.w}</p><h2>${m.t}</h2><span>${m.note}</span></section>
+<div class="list">${m.list.map((x,j)=>`<details class="meal"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><div class="nm">${x.n}</div><div class="chips"><span class="chip p">~${x.kcal} kcal</span><span class="chip p">~${x.p} g protein</span><span class="chip">${x.time}</span>${j>0&&m.k!=='snack'?'<span class="chip">idea · amounts approx.</span>':''}</div></div><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body"><h4>Ingredients</h4><ul>${x.ing.map(i=>`<li>${i}</li>`).join('')}</ul><h4>How to make it</h4><ol>${x.steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="tipx">${x.tip}</div></div></details>`).join('')}</div>`;
+}
+function pick(i){cur=i;try{history.replaceState(null,'','#'+meals[i].k)}catch(e){}draw()}
+tabs.addEventListener('click',ev=>{const b=ev.target.closest('.tab');if(b)pick(+b.dataset.i)});
+tabs.addEventListener('keydown',ev=>{if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return;pick((cur+(ev.key==='ArrowRight'?1:-1)+4)%4);$('t-'+meals[cur].k).focus()});
+draw();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+}
+</script>
+</body>
+</html>
