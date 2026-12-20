@@ -61,6 +61,7 @@ h1{font:800 34px/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
 .chip.p{color:var(--ink)}
+.chip.pr{background:var(--c);border-color:var(--c);color:#111;font-weight:800}
 .pm{font:800 22px/1 Archivo,sans-serif;color:var(--mute);padding-top:6px;transition:transform .2s}
 .meal[open] .pm{transform:rotate(45deg);color:var(--ink)}
 .body{padding:0 16px 18px 62px}
@@ -87,10 +88,10 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 </div>
 <nav class="nav" aria-label="Sections"><a href="./">Training</a><a aria-current='page' href='/meals'>Meals</a></nav>
 <h1>Meal Ideas</h1>
-<p class="sub">Measured portions for your school day · option 1 of each meal is the main plan</p>
+<p class="sub">Protein comes first · every amount in grams and in everyday units · option 1 of each meal is the main plan</p>
 <div class="day" aria-label="Daily habits">
 <div><b>~3 L</b><small>water</small></div>
-<div><b>3</b><small>meals</small></div>
+<div><b>30–50 g</b><small>protein / meal</small></div>
 <div><b>1–2</b><small>snacks</small></div>
 <div><b>Weigh</b><small>raw food</small></div>
 </div>
@@ -107,94 +108,18 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 <div><b>17:30 at home:</b> lunch.</div>
 <div><b>Right after the gym:</b> dinner. On rest days eat it at the same time.</div>
 <div><b>Oil:</b> measure it with a spoon, about 1 teaspoon per meal. Most extra calories hide in oil.</div>
-<div><b>Protein in every meal:</b> eggs, chicken, tuna, meat, cheese or yoghurt.</div>
+<div><b>Protein first in every meal:</b> eat the chicken, eggs, tuna, meat or cheese before the bread, rice or potato. Cooked egg only, never raw.</div>
 </div>
-<p class="foot">Calories and protein are rough estimates. Swap any ingredient for a similar one you have at home. Nutrition guidance, not medical advice.</p>
+<p class="foot">Grams are for raw meat and dry pasta unless it says cooked. Protein and calories are estimates from standard food tables. Swap any ingredient for a similar one you have at home. Nutrition guidance, not medical advice.</p>
 </div>
 
 <script>
 {
-const M=(n,kcal,p,time,ing,steps,tip)=>({n,kcal,p,time,ing,steps,tip});
 const meals=[
-{k:'breakfast',t:'Breakfast',w:'11:20 · at school',c:'yel',note:'Make it at home in the morning or the night before, wrap it and take it to school.',list:[
-M('Scrambled Eggs, Pepper & Whole-Grain Bread (main plan)',445,26,'10 min',
-['3 whole eggs','100 g tomato and pepper, chopped','1 teaspoon oil (5 g), measured','2 slices whole-grain toast (or about half a large whole-grain pita)','Cucumber on the side, as much as you like','Salt and black pepper'],
-['Heat the teaspoon of oil in a non-stick pan on medium heat.','Cook the pepper and tomato for 2 minutes.','Beat the eggs with salt and pepper, pour them in and stir until set.','Put it in the bread, let it cool, wrap it and pack it. No cheese in this one.'],
-'A whole round pita is usually more bread than 2 slices of toast: eat half to three quarters of it.'),
-
-M('Egg, Tomato & Pepper Omelette Sandwich',520,30,'10 min',
-['3 eggs','½ tomato, chopped','¼ green or red pepper, chopped','1 tsp oil','2 slices whole-grain toast (or 1 small Syrian bread)','Pinch of salt and black pepper'],
-['Heat the oil in a small pan on medium heat.','Cook the tomato and pepper for 2 minutes until soft.','Beat the eggs with salt and pepper, pour them in and cook until set (about 2 minutes), then fold.','Put the omelette in the bread, let it cool a little, then wrap it in foil.'],
-'Same taste as shakshuka, but it does not leak in your bag.'),
-M('Boiled Egg & White Cheese Sandwich',480,28,'12 min',
-['2 eggs','30 g white cheese (one matchbox-size piece)','Tomato and cucumber slices','2 slices whole-grain toast'],
-['Boil the eggs for 9–10 minutes, then cool them in cold water.','Peel and slice the eggs.','Fill the bread with egg, cheese, tomato and cucumber.','Wrap tightly. Boil a few eggs at once to save time on other days.'],
-'Boiled eggs keep well for 3 days in the fridge.'),
-M('Tuna & Yoghurt Sandwich',450,35,'5 min',
-['1 can tuna in water, drained','1 tbsp plain yoghurt (or 1 tsp mayonnaise)','Tomato, cucumber, a little onion if you like','2 slices whole-grain toast'],
-['Drain the tuna well.','Mix it with the yoghurt, salt and black pepper.','Spread on the bread and add tomato and cucumber.','Wrap it. No cooking needed.'],
-'Pick tuna in water, not oil: same protein, fewer calories.'),
-M('Chicken & Labneh Wrap',500,35,'5 min',
-['100 g leftover cooked chicken from lunch, sliced','1 tbsp labneh or cream cheese','Tomato and pepper slices','1 Syrian bread or tortilla'],
-['Spread the labneh on the bread.','Add the chicken, tomato and pepper.','Roll it tightly and wrap it in foil.'],
-'Cook a little extra chicken at lunch to use the next morning.')]},
-{k:'lunch',t:'Lunch',w:'17:30 · at home',c:'org',note:'Your biggest meal. Half the plate vegetables or salad, a palm-to-hand of protein, a fist of rice, bulgur or pasta.',list:[
-M('Chicken, Rice & Big Salad (main plan)',705,62,'30 min',
-['250 g raw chicken breast (weigh it raw)','250 g cooked rice, about 1½ cups','Salad: 300 g cucumber, tomato and lettuce','1 teaspoon olive oil on the salad, lemon','1 teaspoon oil for cooking the chicken','Salt, pepper, paprika, garlic'],
-['Season the chicken with salt, pepper, paprika and garlic.','Cook it in a pan with the teaspoon of oil, 5–6 minutes per side, until no pink is left.','Weigh the cooked rice onto the plate.','Fill the rest of the plate with the salad, olive oil and lemon.'],
-'Still hungry? Add more cucumber and tomato, not more rice.'),
-
-M('Chicken, Rice & Salad Plate',650,45,'30 min',
-['150 g chicken breast','1 cup cooked rice (one fist)','1 tsp oil','Salt, pepper, paprika, a little garlic','Salad: tomato, cucumber, lettuce, lemon'],
-['Season the chicken with salt, pepper, paprika and garlic.','Cook it in a pan with the oil, 5–6 minutes per side, until no pink is left inside.','Serve it with one fist of rice.','Fill the rest of the plate with salad and a squeeze of lemon.'],
-'This is your usual lunch, just with the portions measured.'),
-M('Oven Kofta with Potatoes & Tomato',700,38,'45 min',
-['150 g lean minced beef','½ onion, grated, and a little parsley','1 medium potato, sliced','1 tomato and ½ pepper, sliced','Salt, pepper, cumin','½ cup tomato sauce or water'],
-['Mix the mince with onion, parsley, salt, pepper and cumin. Shape small fingers or patties.','Put the potato slices in a tray, then the kofta, tomato and pepper on top.','Pour the tomato sauce over it.','Bake at 200 °C for about 35 minutes until the potatoes are soft.'],
-'No frying needed, the oven does the work.'),
-M('Chicken & Vegetable Tomato Pasta',680,45,'25 min',
-['80 g dry pasta','150 g chicken breast, cut in cubes','½ pepper and ½ onion, chopped','1 tomato, chopped, or 3 tbsp tomato paste with water','1 tsp oil, salt, pepper'],
-['Boil the pasta in salted water as written on the pack.','Cook the chicken in the oil until golden, about 6 minutes.','Add onion, pepper and tomato and cook 5 more minutes into a sauce.','Mix in the drained pasta.'],
-'Weigh the dry pasta once so you learn what 80 g looks like.'),
-M('Bulgur with Chicken & Yoghurt',650,48,'25 min',
-['¾ cup cooked bulgur','150 g chicken breast','1 tomato and ½ pepper, chopped','150 g plain yoghurt','1 tsp oil, salt, pepper'],
-['Cook the bulgur with a little tomato paste for colour.','Cook the chicken in the oil, then slice it.','Serve the bulgur with the chicken, fresh tomato and pepper.','Eat it with the yoghurt on the side.'],
-'Bulgur keeps you full longer than white rice.')]},
-{k:'dinner',t:'Dinner',w:'After gym · right after training',c:'blue',note:'Eat within an hour after training: protein first, plus a few carbs to refill your muscles.',list:[
-M('Eggs, Tuna & Potato Plate (main plan)',555,45,'25 min',
-['2 boiled eggs','1 can tuna in water, about 120 g drained','250 g potato, boiled','Small salad','1 teaspoon olive oil and lemon'],
-['Boil the potato for 15–20 minutes and the eggs for 9–10 minutes.','Drain the tuna well.','Plate everything with the salad, the olive oil and lemon.'],
-'Eat it right after the gym. Boil the potato and eggs before you leave if you can.'),
-
-M('Shakshuka with Bread',430,22,'15 min',
-['2 eggs','1 tomato and ½ pepper, chopped','¼ onion (optional)','1 tsp oil','1 slice whole-grain bread','Cucumber on the side'],
-['Cook the onion and pepper in the oil for 3 minutes.','Add the tomato and cook until it turns into a sauce (about 5 minutes).','Make two holes and crack the eggs in. Cover and cook 3–4 minutes.','Eat with one slice of bread and cucumber.'],
-'Your favourite: just keep it to 2 eggs and 1 slice of bread.'),
-M('Yoghurt or Süzme Bowl with Fruit & Oats',400,25,'3 min',
-['250 g plain yoghurt or süzme yoghurt','3 tbsp oats','1 fruit (apple, orange or a few strawberries)','1 tsp honey'],
-['Put the yoghurt in a bowl.','Add the oats and the chopped fruit.','Drizzle the honey on top and eat.'],
-'Fastest option for when you come home tired.'),
-M('Chicken Wrap with Garlic Yoghurt',480,38,'10 min',
-['120 g cooked chicken (from lunch)','1 Syrian bread or tortilla','Tomato, pepper and lettuce','2 tbsp yoghurt with a little garlic and salt'],
-['Warm the chicken in a pan for 2 minutes.','Mix the yoghurt with garlic and salt.','Spread the sauce on the bread, add chicken and vegetables, roll it up.'],
-'A healthier home version of a shawarma wrap.'),
-M('Tuna & Potato Salad',450,35,'20 min',
-['1 can tuna in water, drained','1 medium boiled potato, cubed','Tomato, cucumber, a little onion and parsley','1 tsp olive oil and lemon juice'],
-['Boil the potato for 15 minutes, cool and cube it.','Chop the vegetables.','Mix everything with the tuna, olive oil, lemon and salt.'],
-'Good cold, so you can make it before the gym.')]},
-{k:'snack',t:'Snacks',w:'Drinks · fruit · evening',c:'grn',note:'Small, measured and planned: they stop you eating the big meals "until completely full".',list:[
-M('Evening Yoghurt & Oats Bowl',310,17,'3 min',
-['250 g low-fat plain yoghurt','40 g oats (about 4 tablespoons)','1 teaspoon honey'],
-['Put the yoghurt in a bowl.','Stir in the oats and the honey.','Eat it about an hour before sleep.'],
-'Protein before sleep helps your muscles recover.'),
-M('School Fruit: Apple & Banana',200,1,'0 min',
-['1 apple, about 180 g','1 banana, about 120 g'],
-['Pack both in your bag.','Eat the apple mid-morning and the banana in the afternoon, or when you are hungry.'],
-'Fruit is better than sweets or sweet drinks. Flavoured milk shakes are not a replacement.'),
-M('Morning Nescafé with Milk',150,8,'2 min',
-['1 cup Nescafé','250 ml milk','No sugar'],
-['Make the Nescafé with the milk instead of water.','Drink it at breakfast time at home.'],
-'Keep to one cup a day and none after the afternoon.')]}];
+{k:"breakfast",t:"Breakfast",w:"11:20 \u00b7 at school",c:"yel",note:"Protein first: aim for 30\u201340 g protein in this meal. Make it at home in the morning or the night before, wrap it and take it to school.",list:[{"n": "Scrambled Eggs, Cheese & Whole-Grain Bread (main plan)", "kcal": 505, "p": 31, "time": "10 min", "ing": ["150 g whole eggs (3 eggs) · 19 g protein", "30 g white cheese (1 matchbox-size piece) · 4 g protein", "100 g tomato and pepper, chopped (1 small tomato + ¼ pepper)", "5 g oil (1 teaspoon)", "60 g whole-grain toast (2 slices) · 7 g protein", "Cucumber on the side, salt and black pepper"], "steps": ["Heat the teaspoon of oil in a non-stick pan on medium heat.", "Cook the pepper and tomato for 2 minutes.", "Beat the eggs with salt and pepper, pour them in, stir until nearly set, then crumble the cheese on top.", "Put it in the bread, let it cool, wrap it and pack it."], "tip": "A whole round pita is usually more bread than 2 slices of toast: eat half to three quarters of it."}, {"n": "Chicken & Labneh Wrap", "kcal": 430, "p": 48, "time": "5 min", "ing": ["130 g cooked chicken breast, sliced (about ½ a cooked breast) · 40 g protein", "30 g labneh or cream cheese (2 tablespoons) · 2 g protein", "80 g tomato and pepper slices", "60 g Syrian bread or tortilla (1 piece) · 5 g protein"], "steps": ["Spread the labneh on the bread.", "Add the chicken, tomato and pepper.", "Roll it tightly and wrap it in foil."], "tip": "Cook a little extra chicken at lunch to use the next morning."}, {"n": "Tuna & Yoghurt Sandwich", "kcal": 325, "p": 40, "time": "5 min", "ing": ["120 g tuna in water, drained (1 can) · 31 g protein", "30 g plain yoghurt (2 tablespoons) · 2 g protein", "80 g tomato, cucumber, a little onion", "60 g whole-grain toast (2 slices) · 7 g protein"], "steps": ["Drain the tuna well.", "Mix it with the yoghurt, salt and black pepper.", "Spread on the bread and add tomato and cucumber.", "Wrap it. No cooking needed."], "tip": "Pick tuna in water, not oil: same protein, fewer calories."}, {"n": "Boiled Egg & White Cheese Sandwich", "kcal": 455, "p": 31, "time": "12 min", "ing": ["150 g boiled eggs (3 eggs) · 19 g protein", "30 g white cheese (1 matchbox-size piece) · 4 g protein", "80 g tomato and cucumber slices", "60 g whole-grain toast (2 slices) · 7 g protein"], "steps": ["Boil the eggs for 9–10 minutes, then cool them in cold water.", "Peel and slice the eggs.", "Fill the bread with egg, cheese, tomato and cucumber.", "Wrap tightly. Boil a few eggs at once to save time."], "tip": "Boiled eggs keep well for 3 days in the fridge."}]},
+{k:"lunch",t:"Lunch",w:"17:30 \u00b7 at home",c:"org",note:"Your biggest protein meal: 45\u201360 g. Start with the chicken, then rice and a big salad. Weigh the meat raw.",list:[{"n": "Chicken, Rice & Big Salad (main plan)", "kcal": 775, "p": 66, "time": "30 min", "ing": ["250 g raw chicken breast, weighed raw (1 large breast, about the size of your hand) · 56 g protein", "250 g cooked rice (about 1½ cups) · 7 g protein", "300 g salad: cucumber, tomato, lettuce (2 big handfuls) · 3 g protein", "10 g oil: half for the chicken, half olive oil on the salad (2 teaspoons)", "Lemon, salt, pepper, paprika, garlic"], "steps": ["Season the chicken with salt, pepper, paprika and garlic.", "Cook it in a pan with half the oil, 5–6 minutes per side, until no pink is left.", "Weigh the cooked rice onto the plate.", "Fill the rest of the plate with the salad, the rest of the oil and lemon."], "tip": "Weigh the chicken raw, before cooking. Still hungry? Add more cucumber and tomato, not more rice."}, {"n": "Oven Kofta with Potatoes & Tomato", "kcal": 555, "p": 45, "time": "45 min", "ing": ["200 g lean minced beef, raw (about 1 big handful) · 40 g protein", "200 g potato, sliced (1 large potato) · 4 g protein", "150 g tomato and pepper (1 tomato + ½ pepper) · 2 g protein", "½ onion, grated, parsley, salt, pepper, cumin, ½ cup tomato sauce or water"], "steps": ["Mix the mince with onion, parsley, salt, pepper and cumin. Shape small fingers or patties.", "Put the potato slices in a tray, then the kofta, tomato and pepper on top.", "Pour the tomato sauce over it.", "Bake at 200 °C for about 35 minutes until the potatoes are soft."], "tip": "No frying needed, the oven does the work. Ask for the leanest mince."}, {"n": "Chicken & Vegetable Tomato Pasta", "kcal": 610, "p": 57, "time": "25 min", "ing": ["200 g raw chicken breast, cubed (1 medium breast) · 45 g protein", "80 g dry pasta (about 1 cup dry) · 10 g protein", "200 g pepper, onion and tomato (1 tomato + ½ pepper + ½ onion) · 2 g protein", "5 g oil (1 teaspoon)"], "steps": ["Boil the pasta in salted water as written on the pack.", "Cook the chicken in the oil until golden, about 6 minutes.", "Add onion, pepper and tomato and cook 5 more minutes into a sauce.", "Mix in the drained pasta."], "tip": "Weigh the dry pasta once so you learn what 80 g looks like."}, {"n": "Bulgur with Chicken & Yoghurt", "kcal": 575, "p": 61, "time": "25 min", "ing": ["200 g raw chicken breast (1 medium breast) · 45 g protein", "200 g cooked bulgur (about 1 cup) · 6 g protein", "150 g tomato and pepper (1 tomato + ½ pepper) · 2 g protein", "150 g plain yoghurt (about 6 tablespoons) · 8 g protein", "5 g oil (1 teaspoon)"], "steps": ["Cook the bulgur with a little tomato paste for colour.", "Cook the chicken in the oil, then slice it.", "Serve the bulgur with the chicken, fresh tomato and pepper.", "Eat it with the yoghurt on the side."], "tip": "Bulgur keeps you full longer than white rice."}]},
+{k:"dinner",t:"Dinner",w:"After gym \u00b7 right after training",c:"blue",note:"Eat within an hour after training: protein first (35\u201345 g), plus a few carbs to refill your muscles.",list:[{"n": "Eggs, Tuna & Potato Plate (main plan)", "kcal": 575, "p": 49, "time": "25 min", "ing": ["100 g boiled eggs (2 eggs) · 13 g protein", "120 g tuna in water, drained (1 can) · 31 g protein", "250 g potato, boiled (1 large or 2 small) · 5 g protein", "150 g small salad (1 handful) · 2 g protein", "5 g olive oil (1 teaspoon)", "Lemon"], "steps": ["Boil the potato for 15–20 minutes and the eggs for 9–10 minutes.", "Drain the tuna well.", "Plate everything with the salad, the olive oil and lemon."], "tip": "Eat it right after the gym. Boil the potato and eggs before you leave if you can."}, {"n": "Chicken Wrap with Garlic Yoghurt", "kcal": 455, "p": 56, "time": "10 min", "ing": ["150 g cooked chicken (from lunch) (about ½ a big cooked breast) · 46 g protein", "60 g Syrian bread or tortilla (1 piece) · 5 g protein", "100 g tomato, pepper and lettuce", "50 g plain yoghurt with garlic and salt (3 tablespoons) · 3 g protein"], "steps": ["Warm the chicken in a pan for 2 minutes.", "Mix the yoghurt with garlic and salt.", "Spread the sauce on the bread, add chicken and vegetables, roll it up."], "tip": "A healthier home version of a shawarma wrap."}, {"n": "Tuna & Potato Salad with Eggs", "kcal": 530, "p": 48, "time": "20 min", "ing": ["120 g tuna in water, drained (1 can) · 31 g protein", "100 g boiled eggs (2 eggs) · 13 g protein", "200 g potato, boiled and cubed (1 big or 2 small) · 4 g protein", "150 g tomato, cucumber, a little onion, parsley · 2 g protein", "5 g olive oil (1 teaspoon)", "Lemon juice and salt"], "steps": ["Boil the potato for 15 minutes, cool and cube it. Boil the eggs 9–10 minutes.", "Chop the vegetables and the eggs.", "Mix everything with the tuna, olive oil, lemon and salt."], "tip": "Good cold, so you can make it before the gym."}, {"n": "Shakshuka with Cheese & Bread", "kcal": 450, "p": 29, "time": "15 min", "ing": ["150 g eggs (3 eggs) · 19 g protein", "30 g white cheese, crumbled (1 matchbox-size piece) · 4 g protein", "200 g tomato, pepper, onion (2 tomatoes + ½ pepper) · 2 g protein", "5 g oil (1 teaspoon)", "30 g whole-grain bread (1 slice) · 4 g protein"], "steps": ["Cook the onion and pepper in the oil for 3 minutes.", "Add the tomato and cook until it turns into a sauce (about 5 minutes).", "Make holes and crack the eggs in. Cover and cook 3–4 minutes, then crumble the cheese on top.", "Eat with the bread and cucumber."], "tip": "Your favourite, now with more protein."}, {"n": "Süzme Yoghurt Bowl with Fruit & Oats", "kcal": 470, "p": 32, "time": "3 min", "ing": ["300 g süzme (strained) yoghurt (about 1 big bowl) · 27 g protein", "30 g oats (3 tablespoons) · 4 g protein", "100 g fruit: apple, orange or a few strawberries", "5 g honey (1 teaspoon)"], "steps": ["Put the yoghurt in a bowl.", "Add the oats and the chopped fruit.", "Drizzle the honey on top and eat."], "tip": "Fastest option for when you come home tired. Lower in protein than the plates above: use it on a busy day only."}]},
+{k:"snack",t:"Snacks",w:"Drinks \u00b7 fruit \u00b7 evening",c:"grn",note:"Small, measured and planned. Choose a protein snack first, fruit second.",list:[{"n": "Evening Yoghurt & Oats Bowl (main plan)", "kcal": 325, "p": 18, "time": "3 min", "ing": ["250 g low-fat plain yoghurt (1 big cup) · 13 g protein", "40 g oats (4 tablespoons) · 5 g protein", "5 g honey (1 teaspoon)"], "steps": ["Put the yoghurt in a bowl.", "Stir in the oats and the honey.", "Eat it about an hour before sleep."], "tip": "Protein before sleep helps your muscles recover."}, {"n": "Protein Snack: 2 Boiled Eggs & Cucumber", "kcal": 175, "p": 14, "time": "10 min", "ing": ["100 g boiled eggs (2 eggs) · 13 g protein", "150 g cucumber (1 medium cucumber) · 2 g protein", "Salt and black pepper"], "steps": ["Boil the eggs for 9–10 minutes and cool them in cold water.", "Peel, salt lightly and eat with the cucumber."], "tip": "Boil 4–6 eggs at once and keep them in the fridge for 3 days."}, {"n": "School Fruit: Apple & Banana", "kcal": 200, "p": 2, "time": "0 min", "ing": ["180 g apple (1 medium apple)", "120 g banana (1 medium banana)"], "steps": ["Pack both in your bag.", "Eat the apple mid-morning and the banana in the afternoon, or when you are hungry."], "tip": "Fruit is better than sweets or sweet drinks. Flavoured milk shakes are not a replacement."}, {"n": "Morning Nescafé with Milk", "kcal": 150, "p": 8, "time": "2 min", "ing": ["250 g milk (1 big glass) · 8 g protein", "1 cup Nescafé, no sugar"], "steps": ["Make the Nescafé with the milk instead of water.", "Drink it at breakfast time at home."], "tip": "Keep to one cup a day and none after the afternoon."}]}];
 const $=id=>document.getElementById(id);
 const tabs=$('tabs'),panel=$('panel');
 const h=new Date().getHours();
@@ -206,7 +131,7 @@ document.documentElement.style.setProperty('--c',`var(--${m.c})`);
 tabs.innerHTML=meals.map((x,i)=>`<button class="tab" role="tab" id="t-${x.k}" aria-selected="${i===cur}" aria-controls="panel" style="--pc:var(--${x.c})" data-i="${i}"><b>${x.t}</b><small>${x.w.split(' · ')[0]}</small><i></i></button>`).join('');
 panel.setAttribute('aria-labelledby','t-'+m.k);
 panel.innerHTML=`<section class="hero"><p>${m.w}</p><h2>${m.t}</h2><span>${m.note}</span></section>
-<div class="list">${m.list.map((x,j)=>`<details class="meal"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><div class="nm">${x.n}</div><div class="chips"><span class="chip p">~${x.kcal} kcal</span><span class="chip p">~${x.p} g protein</span><span class="chip">${x.time}</span>${j>0&&m.k!=='snack'?'<span class="chip">idea · amounts approx.</span>':''}</div></div><span class="pm" aria-hidden="true">+</span></summary>
+<div class="list">${m.list.map((x,j)=>`<details class="meal"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><div class="nm">${x.n}</div><div class="chips"><span class="chip pr">${x.p} g protein</span><span class="chip p">~${x.kcal} kcal</span><span class="chip">${x.time}</span>${j>0&&m.k!=='snack'?'<span class="chip">protein-first idea</span>':''}</div></div><span class="pm" aria-hidden="true">+</span></summary>
 <div class="body"><h4>Ingredients</h4><ul>${x.ing.map(i=>`<li>${i}</li>`).join('')}</ul><h4>How to make it</h4><ol>${x.steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="tipx">${x.tip}</div></div></details>`).join('')}</div>`;
 }
 function pick(i){cur=i;try{history.replaceState(null,'','#'+meals[i].k)}catch(e){}draw()}
