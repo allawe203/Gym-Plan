@@ -144,7 +144,7 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 <details><summary>Can I burn thigh or belly fat directly?</summary><p>No exercise burns fat from one spot. Fat comes off the whole body when you move more and eat right, and the thighs and lower belly are often the last places to shrink. Keep going: leg training makes your legs tighter, not bigger, while you are losing fat.</p></details>
 <details><summary>No machine free?</summary><p>This plan uses dumbbells, a chair, the treadmill and the bike only. If a station is busy, swap in a similar dumbbell exercise instead of skipping it.</p></details>
 <details><summary>When to add weight</summary><p>When every set hits the top of the rep range with good form, add the smallest weight step next session.</p></details>
-<details><summary>Fat loss first, muscle alongside</summary><p>Every gym session ends with 25–40 minutes of cardio, and Wednesday and Friday are easy cardio days. Weights stay short but are not skipped: they keep your muscle so the weight you lose is fat. Shoulders and arms are trained on Tuesday and Sunday.</p></details>
+<details><summary>Fat loss first, muscle alongside</summary><p>Every gym session ends with 25–40 minutes of cardio, and Friday is a cardio and core day. Weights stay short but are not skipped: they keep your muscle so the weight you lose is fat. Shoulders and arms are trained on Tuesday, Wednesday, Friday and Sunday.</p></details>
 <details><summary>When to stop</summary><p>Sharp joint pain, dizziness, chest discomfort or unusual shortness of breath: stop the session and tell an adult or a coach.</p></details>
 </div>
 <p class="foot">Tutorial buttons open YouTube videos. Set ticks are saved on this device for today only. Fitness guidance, not medical advice.</p>
@@ -156,17 +156,22 @@ const Y='https://www.youtube.com/watch?v=';
 const E=(n,tip,s,r,u,v,g)=>({n,tip,s,r,u,v,g});
 const days=[
 {k:'mon',a:'MON',sh:'Rest',d:'Monday',t:'Rest day',m:'',c:'grey',rest:true},
-{k:'tue',a:'TUE',sh:'Full',d:'Tuesday',t:'Full Body Burn A',m:'60 min',c:'grn',ex:[
+{k:'tue',a:'TUE',sh:'Full',d:'Tuesday',t:'Full Body Burn A',m:'40–45 min',c:'grn',ex:[
 E('Goblet Squat','Dumbbell at chest, heels down, sit between the knees.',3,'12','reps','zsN2WvklwDk','A1'),
 E('One-Arm Dumbbell Row','One hand and knee on the chair, flat back, pull the dumbbell to your hip. Each arm.',3,'12','reps','q:one arm dumbbell row proper form','A2'),
 E('Dumbbell Romanian Deadlift','Push hips back, flat back, weights close to legs.',3,'12','reps','hQgFixeXdZo','B1'),
 E('Seated Dumbbell Shoulder Press','Sit on the chair with your back supported, press up and slightly back.',3,'10–12','reps','WKEl69bIGus','B2'),
 E('Dumbbell Lateral Raise','Lead with the elbows, stop at shoulder height.',2,'15','reps','Y29xKcze8Ik'),
 E('Incline Treadmill Walk','Brisk pace, slightly out of breath, hands off the rails.',1,'30','min','')]},
-{k:'wed',a:'WED',sh:'Easy',d:'Wednesday',t:'Easy Cardio',m:'30–45 min',c:'yel',ex:[
-E('Easy Incline Walk or Bike','Easy pace: you can talk in full sentences. No sprints.',1,'30–45','min','')],
-note:['Why easy?','This burns extra fat without tiring your legs for tomorrow. If you feel very tired or sore, rest instead.']},
-{k:'thu',a:'THU',sh:'Legs',d:'Thursday',t:'Lower Body + Core Burn',m:'60 min',c:'blue',ex:[
+{k:'wed',a:'WED',sh:'Upper',d:'Wednesday',t:'Upper Body + Arms',m:'40–45 min',c:'grn',ex:[
+E('Push-Up','Hands under shoulders, body straight. Use the chair or bench to make it easier.',3,'8–12','reps','q:push up proper form','A1'),
+E('One-Arm Dumbbell Row','Hand and knee on the chair, flat back, pull to your hip. Each arm.',3,'12','reps','q:one arm dumbbell row proper form','A2'),
+E('Dumbbell Bench Press','Lie on the bench, press the dumbbells up, lower slowly.',3,'10','reps','q:dumbbell bench press form','B1'),
+E('Dumbbell Lateral Raise','Lead with the elbows, stop at shoulder height.',3,'15','reps','Y29xKcze8Ik','B2'),
+E('Dumbbell Curl','No swinging, elbows by your sides.',3,'12','reps','q:dumbbell bicep curl form','C1'),
+E('Overhead Triceps Extension','One dumbbell in both hands, elbows close to your head.',3,'12','reps','q:overhead dumbbell triceps extension form','C2'),
+E('Incline Treadmill Walk','Easy brisk pace.',1,'10','min','')]},
+{k:'thu',a:'THU',sh:'Legs',d:'Thursday',t:'Lower Body + Core Burn',m:'40–45 min',c:'blue',ex:[
 E('Dumbbell Sumo Squat','Feet wider than shoulders, toes out, hold one dumbbell between your hands, sit straight down.',3,'15','reps','q:dumbbell sumo squat form','A1'),
 E('Plank','Straight line from head to heels, squeeze glutes.',3,'30','sec','BQu26ABuVS0','A2'),
 E('Dumbbell Step-Up','Whole foot on the chair, push through the heel, no jumping. Each leg.',3,'10','reps','q:dumbbell step up exercise form','B1'),
@@ -174,16 +179,20 @@ E('Side Plank','Elbow under shoulder, hips high. Each side.',2,'30','sec','0M-er
 E('Dumbbell Romanian Deadlift','Feel the stretch in the hamstrings.',3,'12','reps','hQgFixeXdZo'),
 E('Bike Intervals','30 s fast, then 90 s easy = 1 round.',8,'1','round','')],
 note:['Too hard at first?','Start with 5 bike rounds, then walk on the incline for the rest of the time.']},
-{k:'fri',a:'FRI',sh:'Easy',d:'Friday',t:'Easy Cardio',m:'30–45 min',c:'yel',ex:[
-E('Easy Incline Walk or Bike','Easy pace: you can talk in full sentences. No sprints.',1,'30–45','min','')],
-note:['Why easy?','Tomorrow is a gym day. Keep today light so you train well. If you feel very tired or sore, rest instead.']},
-{k:'sat',a:'SAT',sh:'Cardio',d:'Saturday',t:'Fat Burn Cardio + Core',m:'60 min',c:'yel',ex:[
+{k:'fri',a:'FRI',sh:'Cardio',d:'Friday',t:'Cardio + Shoulders + Core',m:'40–45 min',c:'yel',ex:[
+E('Easy Incline Walk or Bike','Talk pace, no sprints.',1,'25','min',''),
+E('Dumbbell Lateral Raise','Lead with the elbows, stop at shoulder height.',3,'15','reps','Y29xKcze8Ik'),
+E('Rear Delt Dumbbell Raise','Bend forward, flat back, lift the dumbbells out to the sides.',2,'15','reps','q:dumbbell rear delt raise form'),
+E('Plank','Straight line from head to heels.',3,'30','sec','BQu26ABuVS0'),
+E('Side Plank','Elbow under shoulder, hips high. Each side.',2,'30','sec','0M-erHBl48U')],
+note:['Tired?','If you feel very tired, sore or slept badly, make today an easy walk only.']},
+{k:'sat',a:'SAT',sh:'Cardio',d:'Saturday',t:'Fat Burn Cardio + Core',m:'40–45 min',c:'yel',ex:[
 E('Goblet Squat','Light weight, steady pace.',2,'15','reps','zsN2WvklwDk','A1'),
 E('Plank','Straight line, breathe slowly.',2,'30','sec','BQu26ABuVS0','A2'),
 E('Side Plank','Elbow under shoulder, hips high. Each side.',2,'30','sec','0M-erHBl48U'),
 E('Steady Cardio','Bike or incline walk at a pace where you can talk but not sing.',1,'40','min','')],
 note:['Treadmill safety','Clip the safety cord to your clothes. For a harder workout raise the incline, not the speed.']},
-{k:'sun',a:'SUN',sh:'Full',d:'Sunday',t:'Full Body Burn B',m:'60 min',c:'grn',ex:[
+{k:'sun',a:'SUN',sh:'Full',d:'Sunday',t:'Full Body Burn B',m:'40–45 min',c:'grn',ex:[
 E('Dumbbell Step-Up','Whole foot on the chair, push through the heel, no jumping. Each leg.',3,'10','reps','q:dumbbell step up exercise form','A1'),
 E('Push-Up','Body in a straight line. Too hard? Hands on the chair. Too easy? Lower for 3 seconds.',3,'8–12','reps','q:push up proper form beginner','A2'),
 E('One-Arm Dumbbell Row','One hand and knee on the chair, flat back, pull the dumbbell to your hip. Each arm.',3,'12','reps','q:one arm dumbbell row proper form','B1'),
