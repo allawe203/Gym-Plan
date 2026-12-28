@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f1012">
-<title>Meal Ideas · Gym Plan</title>
+<title>وجبات الخطة · Gym Plan</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,69 +13,70 @@
 <meta name="apple-mobile-web-app-title" content="Gym Plan">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kufam:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0f1012;--panel:#18191c;--card:#1e2023;--line:#2c2f34;--ink:#f3f1ec;--mute:#9d9c96;--yel:#f2c230;--org:#e8743b;--blue:#2f6fe0;--grn:#2aa565;--c:var(--yel)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg)}
-body{color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+body{color:var(--ink);font:16px/1.5 Kufam,system-ui,sans-serif;overflow-x:clip}
 .app{max-width:520px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 header{padding-top:calc(24px + env(safe-area-inset-top))}
 .brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
 .logo{flex:none;width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px #0006}
 .logo svg{width:40px;height:40px}
-.brand .nm2{font:800 15px Archivo,sans-serif;letter-spacing:.01em}
-.brand .nm2 small{display:block;font:500 13px Inter,sans-serif;color:var(--mute)}
+.brand .nm2{font:800 15px Kufam,sans-serif;letter-spacing:.01em}
+.brand .nm2 small{display:block;font:500 13px Kufam,sans-serif;color:var(--mute)}
 .nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px;margin:0 0 18px}
-.nav a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;color:var(--mute);text-decoration:none;font:600 14px Inter,sans-serif}
+.nav a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;color:var(--mute);text-decoration:none;font:600 14px Kufam,sans-serif}
 .nav a[aria-current=page]{background:var(--ink);color:#111}
 .nav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-h1{font:800 34px/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+h1{font:800 34px/1.05 Kufam,sans-serif;margin:0}
 .sub{color:var(--mute);margin:6px 0 0;font-size:15px}
 .day{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:18px}
 .day div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center}
-.day b{display:block;font:800 17px/1.1 Archivo,sans-serif}
+.day b{display:block;font:800 17px/1.1 Kufam,sans-serif}
 .day small{color:var(--mute);font-size:12px}
 .strip{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 85%,transparent);margin:0 -16px;padding:14px 16px 16px}
 .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:4px}
 .tab{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:60px;border-radius:14px;transition:background .18s}
-.tab b{font:800 14px/1 Archivo,sans-serif}
-.tab small{font:500 12px/1 Inter,sans-serif;color:var(--mute)}
+.tab b{font:800 14px/1 Kufam,sans-serif}
+.tab small{font:500 12px/1 Kufam,sans-serif;color:var(--mute)}
 .tab i{width:18px;height:4px;border-radius:2px;background:var(--pc)}
 .tab[aria-selected=true]{background:var(--pc)}
 .tab[aria-selected=true] b,.tab[aria-selected=true] small{color:#111}
 .tab[aria-selected=true] i{background:#111}
 .tab:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 .hero{border-radius:22px;padding:20px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 50%,#000));color:#111}
-.hero p{margin:0;font:600 14px Archivo,sans-serif;opacity:.8}
-.hero h2{font:800 28px/1.05 Archivo,sans-serif;margin:4px 0 8px;letter-spacing:-.01em}
+.hero p{margin:0;font:600 14px Kufam,sans-serif;opacity:.8}
+.hero h2{font:800 28px/1.05 Kufam,sans-serif;margin:4px 0 8px;letter-spacing:-.01em}
 .hero span{font-size:14px;font-weight:500}
 .list{display:grid;gap:10px;margin-top:12px}
 .meal{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .meal summary{list-style:none;cursor:pointer;padding:16px;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:start}
 .meal summary::-webkit-details-marker{display:none}
 .meal summary:focus-visible{outline:3px solid var(--c);outline-offset:-3px;border-radius:18px}
-.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px Archivo,sans-serif;background:color-mix(in srgb,var(--c) 25%,transparent)}
+.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px Kufam,sans-serif;background:color-mix(in srgb,var(--c) 25%,transparent)}
 .meal[open] .num{background:var(--c);color:#111}
-.nm{font:600 18px/1.25 Archivo,sans-serif;margin:5px 0 6px}
+.nm{font:600 18px/1.25 Kufam,sans-serif;margin:5px 0 6px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
 .chip.p{color:var(--ink)}
 .chip.pr{background:var(--c);border-color:var(--c);color:#111;font-weight:800}
-.pm{font:800 22px/1 Archivo,sans-serif;color:var(--mute);padding-top:6px;transition:transform .2s}
+.pm{font:800 22px/1 Kufam,sans-serif;color:var(--mute);padding-top:6px;transition:transform .2s}
 .meal[open] .pm{transform:rotate(45deg);color:var(--ink)}
-.body{padding:0 16px 18px 62px}
-.body h4{font:800 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:4px 0 6px}
-.body ul,.body ol{margin:0 0 14px;padding-left:20px}
+.body{padding:0 62px 18px 16px}
+.body h4{font:800 13px Kufam,sans-serif;color:var(--mute);margin:4px 0 6px}
+.body ul,.body ol{margin:0 0 14px;padding-right:20px;padding-left:0}
 .body li{margin-bottom:4px}
 .body ol li::marker{font-weight:800;color:var(--c)}
 .tipx{background:color-mix(in srgb,var(--c) 12%,var(--panel));border:1px solid color-mix(in srgb,var(--c) 35%,var(--line));border-radius:12px;padding:10px 12px;font-size:14px}
-h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
+h3.sec{font:800 22px/1.1 Kufam,sans-serif;margin:36px 0 12px}
 .rules{display:grid;gap:8px}
 .rules div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;color:var(--mute)}
 .rules b{color:var(--ink)}
+.sh{display:grid;gap:8px;margin-top:8px}.sh div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;color:var(--mute)}.sh b{color:var(--ink)}.tr{direction:ltr;unicode-bidi:isolate}
 .foot{color:var(--mute);font-size:13px;margin-top:24px}
-@media(max-width:380px){.body{padding-left:16px}}
+@media(max-width:380px){.body{padding-right:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -84,42 +85,56 @@ h3.sec{font:800 22px/1.1 Archivo,sans-serif;margin:36px 0 12px}
 <header>
 <div class="brand">
 <div class="logo" aria-hidden="true"><svg viewBox="0 0 512 512"><rect x="100" y="246" width="312" height="20" rx="10" fill="#111214"/><rect x="156" y="150" width="40" height="212" rx="14" fill="#e5402f"/><rect x="316" y="150" width="40" height="212" rx="14" fill="#e5402f"/><rect x="118" y="186" width="32" height="140" rx="12" fill="#111214"/><rect x="362" y="186" width="32" height="140" rx="12" fill="#111214"/></svg></div>
-<div class="nm2">GYM PLAN<small>Train · Track · Repeat</small></div>
+<div class="nm2">GYM PLAN<small>تمرّن · تابع · كرّر</small></div>
 </div>
-<nav class="nav" aria-label="Sections"><a href="./">Training</a><a aria-current='page' href='/meals'>Meals</a></nav>
-<h1>Meal Ideas</h1>
-<p class="sub">Protein comes first · every amount in grams and in everyday units · option 1 of each meal is the main plan</p>
-<div class="day" aria-label="Daily habits">
-<div><b>~3 L</b><small>water</small></div>
-<div><b>30–50 g</b><small>protein / meal</small></div>
-<div><b>1–2</b><small>snacks</small></div>
-<div><b>Weigh</b><small>raw food</small></div>
+<nav class="nav" aria-label="الأقسام"><a href="./">التمارين</a><a aria-current='page' href='/meals'>الوجبات</a></nav>
+<h1>وجبات الخطة</h1>
+<p class="sub">البروتين أولا · كل المقادير بالغرام وبمقاييس البيت · الخيار الأول هو الخطة الرئيسية</p>
+<div class="day" aria-label="عادات يومية">
+<div><b>3 لتر</b><small>ماء</small></div>
+<div><b>30–50 غ</b><small>بروتين / وجبة</small></div>
+<div><b>1–2</b><small>سناك</small></div>
+<div><b>زِن</b><small>الأكل نيّئا</small></div>
 </div>
 </header>
 
-<div class="strip"><div class="tabs" id="tabs" role="tablist" aria-label="Meals"></div></div>
+<div class="strip"><div class="tabs" id="tabs" role="tablist" aria-label="الوجبات"></div></div>
 <main id="panel" role="tabpanel"></main>
 
-<h3 class="sec">Your day of eating</h3>
+<h3 class="sec">يوم الأكل عندك</h3>
 <div class="rules">
-<div><b>07:00 at home:</b> Nescafé made with milk instead of water.</div>
-<div><b>11:20 at school:</b> breakfast sandwich from the list.</div>
-<div><b>During school:</b> 1 apple + 1 banana.</div>
-<div><b>17:30 at home:</b> lunch.</div>
-<div><b>Right after the gym:</b> dinner. On rest days eat it at the same time.</div>
-<div><b>Oil:</b> measure it with a spoon, about 1 teaspoon per meal. Most extra calories hide in oil.</div>
-<div><b>Protein first in every meal:</b> eat the chicken, eggs, tuna, meat or cheese before the bread, rice or potato. Cooked egg only, never raw.</div>
+<div><b>07:00 في البيت:</b> نسكافيه بالحليب بدل الماء.</div>
+<div><b>11:20 في المدرسة:</b> الفطور من القائمة (وخيار الشوفان والبيض).</div>
+<div><b>أثناء المدرسة:</b> تفاحة وموزة.</div>
+<div><b>17:30 في البيت:</b> الغداء.</div>
+<div><b>بعد النادي مباشرة:</b> العشاء. في أيام الراحة كله في الوقت نفسه.</div>
+<div><b>قبل النوم:</b> سناك واحد مقاس (زبادي وشوفان مثلا) ثم لا شيء إلا الماء.</div>
+<div><b>الزيت:</b> قِسه بالملعقة، نحو ملعقة صغيرة لكل وجبة. أغلب السعرات الزائدة تختبئ في الزيت.</div>
+<div><b>البروتين أولا في كل وجبة:</b> كل الدجاج أو البيض أو التونة أو اللحم أو الجبن قبل الخبز أو الأرز أو البطاطس. البيض مطبوخ فقط، لا نيّئ أبدا.</div>
 </div>
-<p class="foot">Grams are for raw meat and dry pasta unless it says cooked. Protein and calories are estimates from standard food tables. Swap any ingredient for a similar one you have at home. Nutrition guidance, not medical advice.</p>
+
+<h3 class="sec">الشوفان: كيف تبدأ</h3>
+<div class="rules">
+<div><b>الحصة:</b> 30 إلى 50 غ (3 إلى 5 ملاعق كبيرة)، لا أكثر. افتح العلبة وابدأ غدا.</div>
+<div><b>طريقة سريعة:</b> الشوفان مع الحليب في علبة الليلة السابقة (يلين في الثلاجة) أو 3 دقائق على النار.</div>
+<div><b>التحلية:</b> موزة أو قرفة. إن أردت العسل فملعقة صغيرة فقط.</div>
+<div><b>قبل التمرين:</b> إن أكلته قبل النادي بساعتين فهو وقود جيد.</div>
+</div>
+
+<h3 class="sec">قائمة التسوق الأسبوعية</h3>
+<div class="sh">
+<div><b>Kasap (جزّار):</b> <span class="tr">Tavuk göğsü ~1.5 kg · Kıyma (az yağlı) 400 g</span></div>
+<div><b>Manav (خضار وفاكهة):</b> <span class="tr">Domates · Biber · Salatalık · Marul · Patates · Elma · Muz · Portakal · Limon</span></div>
+<div><b>Süt ürünleri (ألبان):</b> <span class="tr">Yumurta (30'lu) · Süt · Yoğurt · Süzme yoğurt · Beyaz peynir · Ayran · Labne</span></div>
+<div><b>Bakliyat وجافّة:</b> <span class="tr">Yulaf · Bulgur · Pirinç · Makarna · Tam buğday ekmeği · Ton balığı (suda) · Badem</span></div>
+</div>
+
+<p class="foot">الغرامات للّحم والمعكرونة الجافة وهي نيّئة ما لم يُذكر «مطبوخ». البروتين والسعرات تقديرية من جداول غذاء قياسية. بدّل أي مكوّن بمكوّن مشابه موجود في بيتك. إرشاد غذائي وليس نصيحة طبية.</p>
 </div>
 
 <script>
 {
-const meals=[
-{k:"breakfast",t:"Breakfast",w:"11:20 \u00b7 at school",c:"yel",note:"Protein first: aim for 30\u201340 g protein in this meal. Make it at home in the morning or the night before, wrap it and take it to school.",list:[{"n": "Scrambled Eggs, Cheese & Whole-Grain Bread (main plan)", "kcal": 505, "p": 31, "time": "10 min", "ing": ["150 g whole eggs (3 eggs) · 19 g protein", "30 g white cheese (1 matchbox-size piece) · 4 g protein", "100 g tomato and pepper, chopped (1 small tomato + ¼ pepper)", "5 g oil (1 teaspoon)", "60 g whole-grain toast (2 slices) · 7 g protein", "Cucumber on the side, salt and black pepper"], "steps": ["Heat the teaspoon of oil in a non-stick pan on medium heat.", "Cook the pepper and tomato for 2 minutes.", "Beat the eggs with salt and pepper, pour them in, stir until nearly set, then crumble the cheese on top.", "Put it in the bread, let it cool, wrap it and pack it."], "tip": "A whole round pita is usually more bread than 2 slices of toast: eat half to three quarters of it."}, {"n": "Chicken & Labneh Wrap", "kcal": 430, "p": 48, "time": "5 min", "ing": ["130 g cooked chicken breast, sliced (about ½ a cooked breast) · 40 g protein", "30 g labneh or cream cheese (2 tablespoons) · 2 g protein", "80 g tomato and pepper slices", "60 g Syrian bread or tortilla (1 piece) · 5 g protein"], "steps": ["Spread the labneh on the bread.", "Add the chicken, tomato and pepper.", "Roll it tightly and wrap it in foil."], "tip": "Cook a little extra chicken at lunch to use the next morning."}, {"n": "Tuna & Yoghurt Sandwich", "kcal": 325, "p": 40, "time": "5 min", "ing": ["120 g tuna in water, drained (1 can) · 31 g protein", "30 g plain yoghurt (2 tablespoons) · 2 g protein", "80 g tomato, cucumber, a little onion", "60 g whole-grain toast (2 slices) · 7 g protein"], "steps": ["Drain the tuna well.", "Mix it with the yoghurt, salt and black pepper.", "Spread on the bread and add tomato and cucumber.", "Wrap it. No cooking needed."], "tip": "Pick tuna in water, not oil: same protein, fewer calories."}, {"n": "Boiled Egg & White Cheese Sandwich", "kcal": 455, "p": 31, "time": "12 min", "ing": ["150 g boiled eggs (3 eggs) · 19 g protein", "30 g white cheese (1 matchbox-size piece) · 4 g protein", "80 g tomato and cucumber slices", "60 g whole-grain toast (2 slices) · 7 g protein"], "steps": ["Boil the eggs for 9–10 minutes, then cool them in cold water.", "Peel and slice the eggs.", "Fill the bread with egg, cheese, tomato and cucumber.", "Wrap tightly. Boil a few eggs at once to save time."], "tip": "Boiled eggs keep well for 3 days in the fridge."}]},
-{k:"lunch",t:"Lunch",w:"17:30 \u00b7 at home",c:"org",note:"Your biggest protein meal: 45\u201360 g. Start with the chicken, then rice and a big salad. Weigh the meat raw.",list:[{"n": "Chicken, Rice & Big Salad (main plan)", "kcal": 775, "p": 66, "time": "30 min", "ing": ["250 g raw chicken breast, weighed raw (1 large breast, about the size of your hand) · 56 g protein", "250 g cooked rice (about 1½ cups) · 7 g protein", "300 g salad: cucumber, tomato, lettuce (2 big handfuls) · 3 g protein", "10 g oil: half for the chicken, half olive oil on the salad (2 teaspoons)", "Lemon, salt, pepper, paprika, garlic"], "steps": ["Season the chicken with salt, pepper, paprika and garlic.", "Cook it in a pan with half the oil, 5–6 minutes per side, until no pink is left.", "Weigh the cooked rice onto the plate.", "Fill the rest of the plate with the salad, the rest of the oil and lemon."], "tip": "Weigh the chicken raw, before cooking. Still hungry? Add more cucumber and tomato, not more rice."}, {"n": "Oven Kofta with Potatoes & Tomato", "kcal": 555, "p": 45, "time": "45 min", "ing": ["200 g lean minced beef, raw (about 1 big handful) · 40 g protein", "200 g potato, sliced (1 large potato) · 4 g protein", "150 g tomato and pepper (1 tomato + ½ pepper) · 2 g protein", "½ onion, grated, parsley, salt, pepper, cumin, ½ cup tomato sauce or water"], "steps": ["Mix the mince with onion, parsley, salt, pepper and cumin. Shape small fingers or patties.", "Put the potato slices in a tray, then the kofta, tomato and pepper on top.", "Pour the tomato sauce over it.", "Bake at 200 °C for about 35 minutes until the potatoes are soft."], "tip": "No frying needed, the oven does the work. Ask for the leanest mince."}, {"n": "Chicken & Vegetable Tomato Pasta", "kcal": 610, "p": 57, "time": "25 min", "ing": ["200 g raw chicken breast, cubed (1 medium breast) · 45 g protein", "80 g dry pasta (about 1 cup dry) · 10 g protein", "200 g pepper, onion and tomato (1 tomato + ½ pepper + ½ onion) · 2 g protein", "5 g oil (1 teaspoon)"], "steps": ["Boil the pasta in salted water as written on the pack.", "Cook the chicken in the oil until golden, about 6 minutes.", "Add onion, pepper and tomato and cook 5 more minutes into a sauce.", "Mix in the drained pasta."], "tip": "Weigh the dry pasta once so you learn what 80 g looks like."}, {"n": "Bulgur with Chicken & Yoghurt", "kcal": 575, "p": 61, "time": "25 min", "ing": ["200 g raw chicken breast (1 medium breast) · 45 g protein", "200 g cooked bulgur (about 1 cup) · 6 g protein", "150 g tomato and pepper (1 tomato + ½ pepper) · 2 g protein", "150 g plain yoghurt (about 6 tablespoons) · 8 g protein", "5 g oil (1 teaspoon)"], "steps": ["Cook the bulgur with a little tomato paste for colour.", "Cook the chicken in the oil, then slice it.", "Serve the bulgur with the chicken, fresh tomato and pepper.", "Eat it with the yoghurt on the side."], "tip": "Bulgur keeps you full longer than white rice."}]},
-{k:"dinner",t:"Dinner",w:"After gym \u00b7 right after training",c:"blue",note:"Eat within an hour after training: protein first (35\u201345 g), plus a few carbs to refill your muscles.",list:[{"n": "Eggs, Tuna & Potato Plate (main plan)", "kcal": 575, "p": 49, "time": "25 min", "ing": ["100 g boiled eggs (2 eggs) · 13 g protein", "120 g tuna in water, drained (1 can) · 31 g protein", "250 g potato, boiled (1 large or 2 small) · 5 g protein", "150 g small salad (1 handful) · 2 g protein", "5 g olive oil (1 teaspoon)", "Lemon"], "steps": ["Boil the potato for 15–20 minutes and the eggs for 9–10 minutes.", "Drain the tuna well.", "Plate everything with the salad, the olive oil and lemon."], "tip": "Eat it right after the gym. Boil the potato and eggs before you leave if you can."}, {"n": "Chicken Wrap with Garlic Yoghurt", "kcal": 455, "p": 56, "time": "10 min", "ing": ["150 g cooked chicken (from lunch) (about ½ a big cooked breast) · 46 g protein", "60 g Syrian bread or tortilla (1 piece) · 5 g protein", "100 g tomato, pepper and lettuce", "50 g plain yoghurt with garlic and salt (3 tablespoons) · 3 g protein"], "steps": ["Warm the chicken in a pan for 2 minutes.", "Mix the yoghurt with garlic and salt.", "Spread the sauce on the bread, add chicken and vegetables, roll it up."], "tip": "A healthier home version of a shawarma wrap."}, {"n": "Tuna & Potato Salad with Eggs", "kcal": 530, "p": 48, "time": "20 min", "ing": ["120 g tuna in water, drained (1 can) · 31 g protein", "100 g boiled eggs (2 eggs) · 13 g protein", "200 g potato, boiled and cubed (1 big or 2 small) · 4 g protein", "150 g tomato, cucumber, a little onion, parsley · 2 g protein", "5 g olive oil (1 teaspoon)", "Lemon juice and salt"], "steps": ["Boil the potato for 15 minutes, cool and cube it. Boil the eggs 9–10 minutes.", "Chop the vegetables and the eggs.", "Mix everything with the tuna, olive oil, lemon and salt."], "tip": "Good cold, so you can make it before the gym."}, {"n": "Shakshuka with Cheese & Bread", "kcal": 450, "p": 29, "time": "15 min", "ing": ["150 g eggs (3 eggs) · 19 g protein", "30 g white cheese, crumbled (1 matchbox-size piece) · 4 g protein", "200 g tomato, pepper, onion (2 tomatoes + ½ pepper) · 2 g protein", "5 g oil (1 teaspoon)", "30 g whole-grain bread (1 slice) · 4 g protein"], "steps": ["Cook the onion and pepper in the oil for 3 minutes.", "Add the tomato and cook until it turns into a sauce (about 5 minutes).", "Make holes and crack the eggs in. Cover and cook 3–4 minutes, then crumble the cheese on top.", "Eat with the bread and cucumber."], "tip": "Your favourite, now with more protein."}, {"n": "Süzme Yoghurt Bowl with Fruit & Oats", "kcal": 470, "p": 32, "time": "3 min", "ing": ["300 g süzme (strained) yoghurt (about 1 big bowl) · 27 g protein", "30 g oats (3 tablespoons) · 4 g protein", "100 g fruit: apple, orange or a few strawberries", "5 g honey (1 teaspoon)"], "steps": ["Put the yoghurt in a bowl.", "Add the oats and the chopped fruit.", "Drizzle the honey on top and eat."], "tip": "Fastest option for when you come home tired. Lower in protein than the plates above: use it on a busy day only."}]},
-{k:"snack",t:"Snacks",w:"Drinks \u00b7 fruit \u00b7 evening",c:"grn",note:"Small, measured and planned. Choose a protein snack first, fruit second.",list:[{"n": "Evening Yoghurt & Oats Bowl (main plan)", "kcal": 325, "p": 18, "time": "3 min", "ing": ["250 g low-fat plain yoghurt (1 big cup) · 13 g protein", "40 g oats (4 tablespoons) · 5 g protein", "5 g honey (1 teaspoon)"], "steps": ["Put the yoghurt in a bowl.", "Stir in the oats and the honey.", "Eat it about an hour before sleep."], "tip": "Protein before sleep helps your muscles recover."}, {"n": "Protein Snack: 2 Boiled Eggs & Cucumber", "kcal": 175, "p": 14, "time": "10 min", "ing": ["100 g boiled eggs (2 eggs) · 13 g protein", "150 g cucumber (1 medium cucumber) · 2 g protein", "Salt and black pepper"], "steps": ["Boil the eggs for 9–10 minutes and cool them in cold water.", "Peel, salt lightly and eat with the cucumber."], "tip": "Boil 4–6 eggs at once and keep them in the fridge for 3 days."}, {"n": "School Fruit: Apple & Banana", "kcal": 200, "p": 2, "time": "0 min", "ing": ["180 g apple (1 medium apple)", "120 g banana (1 medium banana)"], "steps": ["Pack both in your bag.", "Eat the apple mid-morning and the banana in the afternoon, or when you are hungry."], "tip": "Fruit is better than sweets or sweet drinks. Flavoured milk shakes are not a replacement."}, {"n": "Morning Nescafé with Milk", "kcal": 150, "p": 8, "time": "2 min", "ing": ["250 g milk (1 big glass) · 8 g protein", "1 cup Nescafé, no sugar"], "steps": ["Make the Nescafé with the milk instead of water.", "Drink it at breakfast time at home."], "tip": "Keep to one cup a day and none after the afternoon."}]}];
+const meals=[{"k": "breakfast", "t": "الفطور", "w": "11:20 · في المدرسة", "c": "yel", "note": "البروتين أولا: هدفك 30 إلى 40 غ بروتين في هذه الوجبة. حضّرها في البيت صباحا أو في الليلة السابقة وخذها معك.", "list": [{"n": "شوفان بالحليب والموز مع بيضتين مسلوقتين (الخطة الرئيسية الجديدة)", "kcal": 515, "p": 27, "time": "10 دقائق", "ing": ["40 غ شوفان (4 ملاعق كبيرة) · 5 غ بروتين", "250 مل حليب (كوب) · 8 غ بروتين", "100 غ موز (موزة صغيرة) مقطعة", "100 غ بيض مسلوق (بيضتان) · 13 غ بروتين", "رشة قرفة، ولا سكر (الموز يحلّيها)"], "steps": ["ضع الشوفان والحليب في علبة محكمة الإغلاق من الليلة السابقة وضعها في الثلاجة (أو اغلِها 3 دقائق على النار صباحا).", "اسلق البيض 9 إلى 10 دقائق ثم برّده بماء بارد.", "أضف الموز والقرفة قبل الأكل مباشرة.", "كل البيضتين أولا، ثم الشوفان."], "tip": "الشوفان يشبعك لوقت أطول من الخبز الأبيض. قِس الشوفان بالملعقة أو بالميزان في أول مرة حتى تعرف شكل 40 غ."}, {"n": "بيض مخفوق وجبن وخبز كامل", "kcal": 505, "p": 31, "time": "10 دقائق", "ing": ["150 غ بيض كامل (3 بيضات) · 19 غ بروتين", "30 غ جبن أبيض (قطعة بحجم علبة كبريت) · 4 غ بروتين", "100 غ طماطم وفلفل مقطّع (طماطمة صغيرة + ربع فلفلة)", "5 غ زيت (ملعقة صغيرة)", "60 غ خبز توست كامل (شريحتان) · 7 غ بروتين", "خيار على الجنب وملح وفلفل أسود"], "steps": ["سخّن ملعقة الزيت في مقلاة غير لاصقة على نار متوسطة.", "اطبخ الفلفل والطماطم دقيقتين.", "اخفق البيض مع الملح والفلفل وصبّه، حرّكه حتى يكاد يستوي ثم فتّت الجبن فوقه.", "ضعه في الخبز، اتركه يبرد، لُفّه وخذه معك."], "tip": "رغيف خبز كامل غالبا أكبر من شريحتي توست: كل نصفه إلى ثلاثة أرباعه."}, {"n": "لفافة دجاج باللبنة", "kcal": 430, "p": 48, "time": "5 دقائق", "ing": ["130 غ صدر دجاج مطبوخ مقطّع (نصف صدرة تقريبا) · 40 غ بروتين", "30 غ لبنة أو جبن كريمي (ملعقتان كبيرتان) · 2 غ بروتين", "80 غ شرائح طماطم وفلفل", "60 غ خبز لفائف سوري أو تورتيلا (قطعة) · 5 غ بروتين"], "steps": ["ادهن اللبنة على الخبز.", "أضف الدجاج والطماطم والفلفل.", "لُفّها بإحكام وغلّفها بورق ألمنيوم."], "tip": "اطبخ دجاجا زائدا في الغداء لتستعمله في اليوم التالي."}, {"n": "ساندويتش تونة وزبادي", "kcal": 325, "p": 40, "time": "5 دقائق", "ing": ["120 غ تونة بالماء مصفّاة (علبة) · 31 غ بروتين", "30 غ زبادي سادة (ملعقتان كبيرتان) · 2 غ بروتين", "80 غ طماطم وخيار وقليل من البصل", "60 غ خبز توست كامل (شريحتان) · 7 غ بروتين"], "steps": ["صفّ التونة جيدا.", "اخلطها مع الزبادي والملح والفلفل الأسود.", "ادهنها على الخبز وأضف الطماطم والخيار.", "لُفّه. بلا طبخ."], "tip": "اختر التونة بالماء لا بالزيت: نفس البروتين وسعرات أقل."}, {"n": "ساندويتش بيض مسلوق وجبن أبيض", "kcal": 455, "p": 31, "time": "12 دقيقة", "ing": ["150 غ بيض مسلوق (3 بيضات) · 19 غ بروتين", "30 غ جبن أبيض · 4 غ بروتين", "80 غ شرائح طماطم وخيار", "60 غ خبز توست كامل (شريحتان) · 7 غ بروتين"], "steps": ["اسلق البيض 9 إلى 10 دقائق ثم برّده بالماء البارد.", "قشّره وقطّعه شرائح.", "املأ الخبز بالبيض والجبن والطماطم والخيار.", "لُفّه جيدا. اسلق عدة بيضات دفعة واحدة لتوفر الوقت."], "tip": "البيض المسلوق يبقى 3 أيام في الثلاجة."}]}, {"k": "lunch", "t": "الغداء", "w": "17:30 · في البيت", "c": "org", "note": "أكبر وجبة بروتين في يومك: 45 إلى 60 غ. ابدأ بالدجاج ثم الأرز والسلطة الكبيرة. زِن اللحم نيّئا.", "list": [{"n": "دجاج وأرز وسلطة كبيرة (الخطة الرئيسية)", "kcal": 775, "p": 66, "time": "30 دقيقة", "ing": ["250 غ صدر دجاج نيّئ يوزن قبل الطبخ (صدرة كبيرة بحجم كفّك) · 56 غ بروتين", "250 غ أرز مطبوخ (كوب ونصف تقريبا) · 7 غ بروتين", "300 غ سلطة: خيار وطماطم وخس (حفنتان كبيرتان) · 3 غ بروتين", "10 غ زيت: نصفه للدجاج ونصفه زيت زيتون على السلطة (ملعقتان صغيرتان)", "ليمون وملح وفلفل وبابريكا وثوم"], "steps": ["تبّل الدجاج بالملح والفلفل والبابريكا والثوم.", "اطبخه في مقلاة بنصف الزيت، 5 إلى 6 دقائق لكل جهة حتى يختفي اللون الوردي.", "زِن الأرز المطبوخ في الطبق.", "املأ بقية الطبق بالسلطة مع بقية الزيت والليمون."], "tip": "زِن الدجاج نيّئا قبل الطبخ. ما زلت جائعا؟ زد الخيار والطماطم لا الأرز."}, {"n": "كفتة بالفرن مع بطاطس وطماطم", "kcal": 555, "p": 45, "time": "45 دقيقة", "ing": ["200 غ لحم مفروم قليل الدهن نيّئ (حفنة كبيرة) · 40 غ بروتين", "200 غ بطاطس شرائح (حبة كبيرة) · 4 غ بروتين", "150 غ طماطم وفلفل (طماطمة + نصف فلفلة) · 2 غ بروتين", "نصف بصلة مبشورة وبقدونس وملح وفلفل وكمون ونصف كوب صلصة طماطم أو ماء"], "steps": ["اخلط اللحم مع البصل والبقدونس والتوابل وشكّله أصابع صغيرة.", "ضع البطاطس في صينية ثم الكفتة والطماطم والفلفل فوقها.", "اسكب الصلصة عليها.", "اخبزها على 200 درجة نحو 35 دقيقة حتى تلين البطاطس."], "tip": "بلا قلي، الفرن يكفي. اطلب أقل لحم مفروم دهنا."}, {"n": "معكرونة بالدجاج والخضار وصلصة الطماطم", "kcal": 610, "p": 57, "time": "25 دقيقة", "ing": ["200 غ صدر دجاج نيّئ مكعّبات (صدرة متوسطة) · 45 غ بروتين", "80 غ معكرونة جافة (كوب جاف تقريبا) · 10 غ بروتين", "200 غ فلفل وبصل وطماطم (طماطمة + نصف فلفلة + نصف بصلة) · 2 غ بروتين", "5 غ زيت (ملعقة صغيرة)"], "steps": ["اسلق المعكرونة بماء مملّح كما على العلبة.", "اطبخ الدجاج في الزيت حتى يذهّب، نحو 6 دقائق.", "أضف البصل والفلفل والطماطم واطبخ 5 دقائق أخرى حتى تصير صلصة.", "اخلط المعكرونة المصفّاة معها."], "tip": "زِن المعكرونة الجافة مرة واحدة لتعرف شكل 80 غ."}, {"n": "برغل بالدجاج مع زبادي", "kcal": 575, "p": 61, "time": "25 دقيقة", "ing": ["200 غ صدر دجاج نيّئ (صدرة متوسطة) · 45 غ بروتين", "200 غ برغل مطبوخ (كوب تقريبا) · 6 غ بروتين", "150 غ طماطم وفلفل · 2 غ بروتين", "150 غ زبادي سادة (6 ملاعق كبيرة تقريبا) · 8 غ بروتين", "5 غ زيت (ملعقة صغيرة)"], "steps": ["اطبخ البرغل مع قليل من معجون الطماطم للّون.", "اطبخ الدجاج في الزيت ثم قطّعه شرائح.", "قدّم البرغل مع الدجاج والطماطم والفلفل الطازجين.", "كل الزبادي إلى جانبه."], "tip": "البرغل يشبعك أطول من الأرز الأبيض."}]}, {"k": "dinner", "t": "العشاء", "w": "بعد النادي · خلال ساعة", "c": "blue", "note": "كله خلال ساعة بعد التمرين: البروتين أولا (35 إلى 45 غ) مع بعض النشويات لتعويض عضلاتك.", "list": [{"n": "طبق بيض وتونة وبطاطس (الخطة الرئيسية)", "kcal": 575, "p": 49, "time": "25 دقيقة", "ing": ["100 غ بيض مسلوق (بيضتان) · 13 غ بروتين", "120 غ تونة بالماء مصفّاة (علبة) · 31 غ بروتين", "250 غ بطاطس مسلوقة (حبة كبيرة أو حبتان صغيرتان) · 5 غ بروتين", "150 غ سلطة صغيرة (حفنة) · 2 غ بروتين", "5 غ زيت زيتون (ملعقة صغيرة)", "ليمون"], "steps": ["اسلق البطاطس 15 إلى 20 دقيقة والبيض 9 إلى 10 دقائق.", "صفّ التونة جيدا.", "رتّب كل شيء في الطبق مع السلطة وزيت الزيتون والليمون."], "tip": "كل بعد النادي بساعة على الأكثر. اسلق البطاطس والبيض قبل الخروج إن استطعت."}, {"n": "لفافة دجاج بصلصة الثوم والزبادي", "kcal": 455, "p": 56, "time": "10 دقائق", "ing": ["150 غ دجاج مطبوخ (من الغداء) (نصف صدرة كبيرة) · 46 غ بروتين", "60 غ خبز سوري أو تورتيلا (قطعة) · 5 غ بروتين", "100 غ طماطم وفلفل وخس", "50 غ زبادي سادة مع ثوم وملح (3 ملاعق كبيرة) · 3 غ بروتين"], "steps": ["سخّن الدجاج في مقلاة دقيقتين.", "اخلط الزبادي مع الثوم والملح.", "ادهن الصلصة على الخبز، أضف الدجاج والخضار ولُفّها."], "tip": "نسخة صحية من شاورما البيت."}, {"n": "سلطة تونة وبطاطس مع بيض", "kcal": 530, "p": 48, "time": "20 دقيقة", "ing": ["120 غ تونة بالماء مصفّاة (علبة) · 31 غ بروتين", "100 غ بيض مسلوق (بيضتان) · 13 غ بروتين", "200 غ بطاطس مسلوقة مقطّعة مكعبات · 4 غ بروتين", "150 غ طماطم وخيار وقليل من البصل وبقدونس · 2 غ بروتين", "5 غ زيت زيتون (ملعقة صغيرة)", "عصير ليمون وملح"], "steps": ["اسلق البطاطس 15 دقيقة، برّدها وقطّعها. اسلق البيض 9 إلى 10 دقائق.", "قطّع الخضار والبيض.", "اخلط كل شيء مع التونة وزيت الزيتون والليمون والملح."], "tip": "ممتازة باردة، فيمكنك تحضيرها قبل النادي."}, {"n": "شكشوكة مع جبن وخبز", "kcal": 450, "p": 29, "time": "15 دقيقة", "ing": ["150 غ بيض (3 بيضات) · 19 غ بروتين", "30 غ جبن أبيض مفتّت · 4 غ بروتين", "200 غ طماطم وفلفل وبصل (طماطمتان + نصف فلفلة) · 2 غ بروتين", "5 غ زيت (ملعقة صغيرة)", "30 غ خبز كامل (شريحة) · 4 غ بروتين"], "steps": ["اطبخ البصل والفلفل في الزيت 3 دقائق.", "أضف الطماطم واطبخها حتى تصير صلصة (نحو 5 دقائق).", "اعمل فجوات واكسر البيض فيها، غطّها 3 إلى 4 دقائق ثم فتّت الجبن فوقها.", "كلها مع الخبز والخيار."], "tip": "وجبتك المفضلة بنسبة بروتين أعلى."}, {"n": "زبادي سوزمه مع فاكهة وشوفان", "kcal": 470, "p": 32, "time": "3 دقائق", "ing": ["300 غ زبادي سوزمه (وعاء كبير) · 27 غ بروتين", "30 غ شوفان (3 ملاعق كبيرة) · 4 غ بروتين", "100 غ فاكهة: تفاحة أو برتقالة أو بضع فراولات", "5 غ عسل (ملعقة صغيرة)"], "steps": ["ضع الزبادي في وعاء.", "أضف الشوفان والفاكهة المقطّعة.", "رشّ العسل وكل."], "tip": "أسرع خيار حين تصل متعبا. بروتينه أقل من الأطباق الأخرى: للأيام المزدحمة فقط."}]}, {"k": "snack", "t": "السناك", "w": "مشروبات · فاكهة · مساء", "c": "grn", "note": "صغير ومقاس ومخطّط له. اختر سناك البروتين أولا ثم الفاكهة.", "list": [{"n": "وعاء زبادي وشوفان مسائي (الخطة الرئيسية)", "kcal": 325, "p": 18, "time": "3 دقائق", "ing": ["250 غ زبادي سادة قليل الدسم (كوب كبير) · 13 غ بروتين", "40 غ شوفان (4 ملاعق كبيرة) · 5 غ بروتين", "5 غ عسل (ملعقة صغيرة)"], "steps": ["ضع الزبادي في وعاء.", "أضف الشوفان والعسل وحرّك.", "اتركه 5 دقائق ليلين الشوفان ثم كل."], "tip": "الشوفان هنا يعمل كنشويات بطيئة تشبعك قبل النوم."}, {"n": "زبادي مع تفاحة", "kcal": 230, "p": 13, "time": "2 دقيقة", "ing": ["250 غ زبادي سادة قليل الدسم · 13 غ بروتين", "تفاحة متوسطة (150 غ)"], "steps": ["قطّع التفاحة وكلها مع الزبادي."], "tip": "للأيام التي لا تجوع فيها كثيرا."}, {"n": "بيضتان مسلوقتان وبرتقالة", "kcal": 205, "p": 13, "time": "10 دقائق", "ing": ["100 غ بيض مسلوق (بيضتان) · 13 غ بروتين", "برتقالة متوسطة"], "steps": ["اسلق البيض 9 إلى 10 دقائق وبرّده.", "كل البيض ثم البرتقالة."], "tip": "سناك سهل تأخذه معك في المدرسة."}, {"n": "عيران وحفنة لوز", "kcal": 190, "p": 13, "time": "1 دقيقة", "ing": ["300 مل عيران · 10 غ بروتين", "15 غ لوز نيّئ غير مملّح (حفنة صغيرة، نحو 12 حبة) · 3 غ بروتين"], "steps": ["اشرب العيران وكل اللوز ببطء."], "tip": "اللوز يُقاس بالحفنة الصغيرة لا بالكيس: الكيس يضيف سعرات كثيرة بسرعة."}]}];
 const $=id=>document.getElementById(id);
 const tabs=$('tabs'),panel=$('panel');
 const h=new Date().getHours();
@@ -131,8 +146,8 @@ document.documentElement.style.setProperty('--c',`var(--${m.c})`);
 tabs.innerHTML=meals.map((x,i)=>`<button class="tab" role="tab" id="t-${x.k}" aria-selected="${i===cur}" aria-controls="panel" style="--pc:var(--${x.c})" data-i="${i}"><b>${x.t}</b><small>${x.w.split(' · ')[0]}</small><i></i></button>`).join('');
 panel.setAttribute('aria-labelledby','t-'+m.k);
 panel.innerHTML=`<section class="hero"><p>${m.w}</p><h2>${m.t}</h2><span>${m.note}</span></section>
-<div class="list">${m.list.map((x,j)=>`<details class="meal"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><div class="nm">${x.n}</div><div class="chips"><span class="chip pr">${x.p} g protein</span><span class="chip p">~${x.kcal} kcal</span><span class="chip">${x.time}</span>${j>0&&m.k!=='snack'?'<span class="chip">protein-first idea</span>':''}</div></div><span class="pm" aria-hidden="true">+</span></summary>
-<div class="body"><h4>Ingredients</h4><ul>${x.ing.map(i=>`<li>${i}</li>`).join('')}</ul><h4>How to make it</h4><ol>${x.steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="tipx">${x.tip}</div></div></details>`).join('')}</div>`;
+<div class="list">${m.list.map((x,j)=>`<details class="meal"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><div class="nm">${x.n}</div><div class="chips"><span class="chip pr">${x.p} غ بروتين</span><span class="chip p">~${x.kcal} سعرة</span><span class="chip">${x.time}</span>${j>0&&m.k!=='snack'?'<span class="chip">فكرة بروتين أولا</span>':''}</div></div><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body"><h4>المقادير</h4><ul>${x.ing.map(i=>`<li>${i}</li>`).join('')}</ul><h4>الطريقة</h4><ol>${x.steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="tipx">${x.tip}</div></div></details>`).join('')}</div>`;
 }
 function pick(i){cur=i;try{history.replaceState(null,'','#'+meals[i].k)}catch(e){}draw()}
 tabs.addEventListener('click',ev=>{const b=ev.target.closest('.tab');if(b)pick(+b.dataset.i)});
